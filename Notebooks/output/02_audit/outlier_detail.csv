@@ -1,0 +1,179 @@
+﻿indikator,kode_bps,nama,provinsi,tipe,nilai,batas_bawah,batas_atas
+energi,1113,Gayo Lues,Aceh,Kabupaten,120.0,74.1275,117.66750000000002
+energi,1115,Nagan Raya,Aceh,Kabupaten,120.0,74.1275,117.66750000000002
+energi,1117,Bener Meriah,Aceh,Kabupaten,119.88,74.1275,117.66750000000002
+energi,3521,Ngawi,Jawa Timur,Kabupaten,120.0,74.1275,117.66750000000002
+energi,3602,Lebak,Banten,Kabupaten,117.88,74.1275,117.66750000000002
+energi,5104,Gianyar,Bali,Kabupaten,117.98,74.1275,117.66750000000002
+energi,5106,Bangli,Bali,Kabupaten,119.34,74.1275,117.66750000000002
+energi,5203,Lombok Timur,Nusa Tenggara Barat,Kabupaten,120.0,74.1275,117.66750000000002
+energi,5208,Lombok Utara,Nusa Tenggara Barat,Kabupaten,119.29,74.1275,117.66750000000002
+energi,9212,Pegunungan Arfak,Papua Barat,Kabupaten,69.08,74.1275,117.66750000000002
+energi,9403,Paniai,Papua Tengah,Kabupaten,71.6,74.1275,117.66750000000002
+energi,9407,Intan Jaya,Papua Tengah,Kabupaten,71.75,74.1275,117.66750000000002
+energi,9408,Deiyai,Papua Tengah,Kabupaten,71.74,74.1275,117.66750000000002
+energi,9507,Lanny Jaya,Papua Pegunungan,Kabupaten,120.0,74.1275,117.66750000000002
+prohe,9405,Puncak,Papua Tengah,Kabupaten,28.0,30.820000000000007,149.83999999999997
+prohe,9503,Yahukimo,Papua Pegunungan,Kabupaten,30.8,30.820000000000007,149.83999999999997
+prohe,9504,Tolikara,Papua Pegunungan,Kabupaten,28.0,30.820000000000007,149.83999999999997
+prohe,9505,Mamberamo Tengah,Papua Pegunungan,Kabupaten,28.0,30.820000000000007,149.83999999999997
+prohe,9507,Lanny Jaya,Papua Pegunungan,Kabupaten,30.08,30.820000000000007,149.83999999999997
+prohe,9508,Nduga,Papua Pegunungan,Kabupaten,28.0,30.820000000000007,149.83999999999997
+miskin,5311,Sumba Timur,Nusa Tenggara Timur,Kabupaten,27.04,-4.712499999999997,24.867499999999996
+miskin,5312,Sumba Barat,Nusa Tenggara Timur,Kabupaten,26.52,-4.712499999999997,24.867499999999996
+miskin,5314,Rote Ndao,Nusa Tenggara Timur,Kabupaten,25.78,-4.712499999999997,24.867499999999996
+miskin,5317,Sumba Tengah,Nusa Tenggara Timur,Kabupaten,30.84,-4.712499999999997,24.867499999999996
+miskin,5318,Sumba Barat Daya,Nusa Tenggara Timur,Kabupaten,27.2,-4.712499999999997,24.867499999999996
+miskin,5319,Manggarai Timur,Nusa Tenggara Timur,Kabupaten,24.9,-4.712499999999997,24.867499999999996
+miskin,5320,Sabu Raijua,Nusa Tenggara Timur,Kabupaten,28.13,-4.712499999999997,24.867499999999996
+miskin,8108,Maluku Barat Daya,Maluku,Kabupaten,27.95,-4.712499999999997,24.867499999999996
+miskin,9105,Kepulauan Yapen,Papua,Kabupaten,25.69,-4.712499999999997,24.867499999999996
+miskin,9115,Waropen,Papua,Kabupaten,29.85,-4.712499999999997,24.867499999999996
+miskin,9119,Supiori,Papua,Kabupaten,37.72,-4.712499999999997,24.867499999999996
+miskin,9120,Mamberamo Raya,Papua,Kabupaten,30.29,-4.712499999999997,24.867499999999996
+miskin,9206,Teluk Bintuni,Papua Barat,Kabupaten,26.99,-4.712499999999997,24.867499999999996
+miskin,9207,Teluk Wondama,Papua Barat,Kabupaten,28.47,-4.712499999999997,24.867499999999996
+miskin,9211,Manokwari Selatan,Papua Barat,Kabupaten,26.83,-4.712499999999997,24.867499999999996
+miskin,9212,Pegunungan Arfak,Papua Barat,Kabupaten,31.76,-4.712499999999997,24.867499999999996
+miskin,9303,Mappi,Papua Selatan,Kabupaten,25.7,-4.712499999999997,24.867499999999996
+miskin,9402,Puncak Jaya,Papua Tengah,Kabupaten,35.94,-4.712499999999997,24.867499999999996
+miskin,9403,Paniai,Papua Tengah,Kabupaten,37.07,-4.712499999999997,24.867499999999996
+miskin,9405,Puncak,Papua Tengah,Kabupaten,37.49,-4.712499999999997,24.867499999999996
+miskin,9406,Dogiyai,Papua Tengah,Kabupaten,30.03,-4.712499999999997,24.867499999999996
+miskin,9407,Intan Jaya,Papua Tengah,Kabupaten,41.42,-4.712499999999997,24.867499999999996
+miskin,9408,Deiyai,Papua Tengah,Kabupaten,39.01,-4.712499999999997,24.867499999999996
+miskin,9501,Jayawijaya,Papua Pegunungan,Kabupaten,32.28,-4.712499999999997,24.867499999999996
+miskin,9502,Pegunungan Bintang,Papua Pegunungan,Kabupaten,28.95,-4.712499999999997,24.867499999999996
+miskin,9503,Yahukimo,Papua Pegunungan,Kabupaten,33.82,-4.712499999999997,24.867499999999996
+miskin,9504,Tolikara,Papua Pegunungan,Kabupaten,31.22,-4.712499999999997,24.867499999999996
+miskin,9505,Mamberamo Tengah,Papua Pegunungan,Kabupaten,35.27,-4.712499999999997,24.867499999999996
+miskin,9506,Yalimo,Papua Pegunungan,Kabupaten,30.02,-4.712499999999997,24.867499999999996
+miskin,9507,Lanny Jaya,Papua Pegunungan,Kabupaten,34.12,-4.712499999999997,24.867499999999996
+miskin,9508,Nduga,Papua Pegunungan,Kabupaten,36.28,-4.712499999999997,24.867499999999996
+miskin,9601,Sorong,Papua Barat Daya,Kabupaten,25.71,-4.712499999999997,24.867499999999996
+miskin,9604,Tambrauw,Papua Barat Daya,Kabupaten,29.88,-4.712499999999997,24.867499999999996
+miskin,9605,Maybrat,Papua Barat Daya,Kabupaten,29.18,-4.712499999999997,24.867499999999996
+cvharga,3216,Bekasi,Jawa Barat,Kabupaten,11.36,1.45125,9.70125
+cvharga,7203,Donggala,Sulawesi Tengah,Kabupaten,14.99,1.45125,9.70125
+cvharga,7324,Luwu Timur,Sulawesi Selatan,Kabupaten,13.5,1.45125,9.70125
+cvharga,7373,Kota Palopo,Sulawesi Selatan,Kota,10.1,1.45125,9.70125
+cvharga,7410,Buton Utara,Sulawesi Tenggara,Kabupaten,10.11,1.45125,9.70125
+cvharga,7412,Konawe Kepulauan,Sulawesi Tenggara,Kabupaten,16.2,1.45125,9.70125
+cvharga,9105,Kepulauan Yapen,Papua,Kabupaten,10.51,1.45125,9.70125
+cvharga,9207,Teluk Wondama,Papua Barat,Kabupaten,11.15,1.45125,9.70125
+cvharga,9301,Merauke,Papua Selatan,Kabupaten,14.3,1.45125,9.70125
+cvharga,9502,Pegunungan Bintang,Papua Pegunungan,Kabupaten,16.2,1.45125,9.70125
+cvharga,9503,Yahukimo,Papua Pegunungan,Kabupaten,15.38,1.45125,9.70125
+cvharga,9504,Tolikara,Papua Pegunungan,Kabupaten,16.2,1.45125,9.70125
+cvharga,9505,Mamberamo Tengah,Papua Pegunungan,Kabupaten,16.2,1.45125,9.70125
+cvharga,9506,Yalimo,Papua Pegunungan,Kabupaten,12.96,1.45125,9.70125
+cvharga,9507,Lanny Jaya,Papua Pegunungan,Kabupaten,16.2,1.45125,9.70125
+cvharga,9508,Nduga,Papua Pegunungan,Kabupaten,20.0,1.45125,9.70125
+pou,8101,Maluku Tengah,Maluku,Kabupaten,34.3,-3.008750000000001,21.54125
+pou,8102,Maluku Tenggara,Maluku,Kabupaten,30.97,-3.008750000000001,21.54125
+pou,8103,Kepulauan Tanimbar,Maluku,Kabupaten,35.83,-3.008750000000001,21.54125
+pou,8104,Buru,Maluku,Kabupaten,32.66,-3.008750000000001,21.54125
+pou,8105,Seram Bagian Timur,Maluku,Kabupaten,33.34,-3.008750000000001,21.54125
+pou,8106,Seram Bagian Barat,Maluku,Kabupaten,32.71,-3.008750000000001,21.54125
+pou,8107,Kepulauan Aru,Maluku,Kabupaten,33.39,-3.008750000000001,21.54125
+pou,8108,Maluku Barat Daya,Maluku,Kabupaten,30.33,-3.008750000000001,21.54125
+pou,8109,Buru Selatan,Maluku,Kabupaten,33.01,-3.008750000000001,21.54125
+pou,8171,Kota Ambon,Maluku,Kota,27.62,-3.008750000000001,21.54125
+pou,8172,Kota Tual,Maluku,Kota,27.91,-3.008750000000001,21.54125
+pou,8201,Halmahera Barat,Maluku Utara,Kabupaten,33.55,-3.008750000000001,21.54125
+pou,8203,Halmahera Utara,Maluku Utara,Kabupaten,29.24,-3.008750000000001,21.54125
+pou,8204,Halmahera Selatan,Maluku Utara,Kabupaten,28.3,-3.008750000000001,21.54125
+pou,8205,Kepulauan Sula,Maluku Utara,Kabupaten,35.11,-3.008750000000001,21.54125
+pou,8206,Halmahera Timur,Maluku Utara,Kabupaten,29.13,-3.008750000000001,21.54125
+pou,8207,Pulau Morotai,Maluku Utara,Kabupaten,30.13,-3.008750000000001,21.54125
+pou,8208,Pulau Taliabu,Maluku Utara,Kabupaten,32.64,-3.008750000000001,21.54125
+pou,8271,Kota Ternate,Maluku Utara,Kota,22.16,-3.008750000000001,21.54125
+pou,8272,Kota Tidore Kepulauan,Maluku Utara,Kota,29.05,-3.008750000000001,21.54125
+pou,9105,Kepulauan Yapen,Papua,Kabupaten,28.05,-3.008750000000001,21.54125
+pou,9106,Biak Numfor,Papua,Kabupaten,32.14,-3.008750000000001,21.54125
+pou,9110,Sarmi,Papua,Kabupaten,41.91,-3.008750000000001,21.54125
+pou,9111,Keerom,Papua,Kabupaten,37.83,-3.008750000000001,21.54125
+pou,9115,Waropen,Papua,Kabupaten,36.35,-3.008750000000001,21.54125
+pou,9119,Supiori,Papua,Kabupaten,33.58,-3.008750000000001,21.54125
+pou,9120,Mamberamo Raya,Papua,Kabupaten,52.1,-3.008750000000001,21.54125
+pou,9202,Manokwari,Papua Barat,Kabupaten,22.18,-3.008750000000001,21.54125
+pou,9212,Pegunungan Arfak,Papua Barat,Kabupaten,32.68,-3.008750000000001,21.54125
+pou,9302,Boven Digoel,Papua Selatan,Kabupaten,39.74,-3.008750000000001,21.54125
+pou,9303,Mappi,Papua Selatan,Kabupaten,46.32,-3.008750000000001,21.54125
+pou,9304,Asmat,Papua Selatan,Kabupaten,37.04,-3.008750000000001,21.54125
+pou,9401,Nabire,Papua Tengah,Kabupaten,24.93,-3.008750000000001,21.54125
+pou,9403,Paniai,Papua Tengah,Kabupaten,56.52,-3.008750000000001,21.54125
+pou,9404,Mimika,Papua Tengah,Kabupaten,22.09,-3.008750000000001,21.54125
+pou,9405,Puncak,Papua Tengah,Kabupaten,52.86,-3.008750000000001,21.54125
+pou,9406,Dogiyai,Papua Tengah,Kabupaten,57.88,-3.008750000000001,21.54125
+pou,9407,Intan Jaya,Papua Tengah,Kabupaten,38.16,-3.008750000000001,21.54125
+pou,9408,Deiyai,Papua Tengah,Kabupaten,57.91,-3.008750000000001,21.54125
+pou,9501,Jayawijaya,Papua Pegunungan,Kabupaten,26.85,-3.008750000000001,21.54125
+pou,9503,Yahukimo,Papua Pegunungan,Kabupaten,46.36,-3.008750000000001,21.54125
+pou,9504,Tolikara,Papua Pegunungan,Kabupaten,38.64,-3.008750000000001,21.54125
+pou,9505,Mamberamo Tengah,Papua Pegunungan,Kabupaten,29.91,-3.008750000000001,21.54125
+pou,9508,Nduga,Papua Pegunungan,Kabupaten,21.67,-3.008750000000001,21.54125
+pou,9601,Sorong,Papua Barat Daya,Kabupaten,23.54,-3.008750000000001,21.54125
+pou,9603,Raja Ampat,Papua Barat Daya,Kabupaten,21.95,-3.008750000000001,21.54125
+rlsp,3527,Sampang,Jawa Timur,Kabupaten,5.06,5.562499999999999,12.3825
+rlsp,9402,Puncak Jaya,Papua Tengah,Kabupaten,5.17,5.562499999999999,12.3825
+rlsp,9403,Paniai,Papua Tengah,Kabupaten,3.29,5.562499999999999,12.3825
+rlsp,9405,Puncak,Papua Tengah,Kabupaten,2.12,5.562499999999999,12.3825
+rlsp,9406,Dogiyai,Papua Tengah,Kabupaten,4.14,5.562499999999999,12.3825
+rlsp,9407,Intan Jaya,Papua Tengah,Kabupaten,2.32,5.562499999999999,12.3825
+rlsp,9408,Deiyai,Papua Tengah,Kabupaten,1.89,5.562499999999999,12.3825
+rlsp,9501,Jayawijaya,Papua Pegunungan,Kabupaten,5.49,5.562499999999999,12.3825
+rlsp,9502,Pegunungan Bintang,Papua Pegunungan,Kabupaten,3.45,5.562499999999999,12.3825
+rlsp,9503,Yahukimo,Papua Pegunungan,Kabupaten,3.89,5.562499999999999,12.3825
+rlsp,9504,Tolikara,Papua Pegunungan,Kabupaten,2.85,5.562499999999999,12.3825
+rlsp,9505,Mamberamo Tengah,Papua Pegunungan,Kabupaten,4.51,5.562499999999999,12.3825
+rlsp,9507,Lanny Jaya,Papua Pegunungan,Kabupaten,4.75,5.562499999999999,12.3825
+rlsp,9508,Nduga,Papua Pegunungan,Kabupaten,4.42,5.562499999999999,12.3825
+tnpair,1410,Kepulauan Meranti,Riau,Kabupaten,88.32,-23.291249999999994,73.51874999999998
+tnpair,6101,Sambas,Kalimantan Barat,Kabupaten,94.29,-23.291249999999994,73.51874999999998
+tnpair,6102,Mempawah,Kalimantan Barat,Kabupaten,76.59,-23.291249999999994,73.51874999999998
+tnpair,6112,Kubu Raya,Kalimantan Barat,Kabupaten,83.93,-23.291249999999994,73.51874999999998
+tnpair,9120,Mamberamo Raya,Papua,Kabupaten,94.84,-23.291249999999994,73.51874999999998
+tnpair,9303,Mappi,Papua Selatan,Kabupaten,80.31,-23.291249999999994,73.51874999999998
+tnpair,9304,Asmat,Papua Selatan,Kabupaten,88.17,-23.291249999999994,73.51874999999998
+tnpair,9402,Puncak Jaya,Papua Tengah,Kabupaten,86.63,-23.291249999999994,73.51874999999998
+tnpair,9403,Paniai,Papua Tengah,Kabupaten,92.26,-23.291249999999994,73.51874999999998
+tnpair,9405,Puncak,Papua Tengah,Kabupaten,91.9,-23.291249999999994,73.51874999999998
+tnpair,9406,Dogiyai,Papua Tengah,Kabupaten,86.52,-23.291249999999994,73.51874999999998
+tnpair,9407,Intan Jaya,Papua Tengah,Kabupaten,94.88,-23.291249999999994,73.51874999999998
+tnpair,9408,Deiyai,Papua Tengah,Kabupaten,92.07,-23.291249999999994,73.51874999999998
+tnpair,9501,Jayawijaya,Papua Pegunungan,Kabupaten,79.84,-23.291249999999994,73.51874999999998
+tnpair,9502,Pegunungan Bintang,Papua Pegunungan,Kabupaten,77.05,-23.291249999999994,73.51874999999998
+tnpair,9504,Tolikara,Papua Pegunungan,Kabupaten,95.43,-23.291249999999994,73.51874999999998
+tnpair,9505,Mamberamo Tengah,Papua Pegunungan,Kabupaten,98.81,-23.291249999999994,73.51874999999998
+tnpair,9506,Yalimo,Papua Pegunungan,Kabupaten,99.21,-23.291249999999994,73.51874999999998
+tnpair,9507,Lanny Jaya,Papua Pegunungan,Kabupaten,99.62,-23.291249999999994,73.51874999999998
+tnpair,9508,Nduga,Papua Pegunungan,Kabupaten,99.97,-23.291249999999994,73.51874999999998
+pph,1109,Simeulue,Aceh,Kabupaten,64.34,65.1575,107.3375
+pph,5311,Sumba Timur,Nusa Tenggara Timur,Kabupaten,63.02,65.1575,107.3375
+pph,5320,Sabu Raijua,Nusa Tenggara Timur,Kabupaten,55.54,65.1575,107.3375
+pph,7403,Muna,Sulawesi Tenggara,Kabupaten,61.08,65.1575,107.3375
+pph,7414,Buton Tengah,Sulawesi Tenggara,Kabupaten,62.34,65.1575,107.3375
+pph,8103,Kepulauan Tanimbar,Maluku,Kabupaten,63.43,65.1575,107.3375
+pph,8107,Kepulauan Aru,Maluku,Kabupaten,61.56,65.1575,107.3375
+pph,8109,Buru Selatan,Maluku,Kabupaten,62.66,65.1575,107.3375
+pph,8205,Kepulauan Sula,Maluku Utara,Kabupaten,61.94,65.1575,107.3375
+pph,9115,Waropen,Papua,Kabupaten,60.46,65.1575,107.3375
+pph,9212,Pegunungan Arfak,Papua Barat,Kabupaten,56.29,65.1575,107.3375
+pph,9303,Mappi,Papua Selatan,Kabupaten,58.99,65.1575,107.3375
+pph,9403,Paniai,Papua Tengah,Kabupaten,63.93,65.1575,107.3375
+pph,9405,Puncak,Papua Tengah,Kabupaten,42.98,65.1575,107.3375
+pph,9503,Yahukimo,Papua Pegunungan,Kabupaten,55.59,65.1575,107.3375
+pph,9504,Tolikara,Papua Pegunungan,Kabupaten,50.49,65.1575,107.3375
+pph,9505,Mamberamo Tengah,Papua Pegunungan,Kabupaten,53.16,65.1575,107.3375
+pph,9508,Nduga,Papua Pegunungan,Kabupaten,51.7,65.1575,107.3375
+pph,9602,Sorong Selatan,Papua Barat Daya,Kabupaten,62.93,65.1575,107.3375
+stunting,5302,Timor Tengah Selatan,Nusa Tenggara Timur,Kabupaten,56.8,-0.7499999999999964,45.849999999999994
+stunting,5303,Timor Tengah Utara,Nusa Tenggara Timur,Kabupaten,47.3,-0.7499999999999964,45.849999999999994
+stunting,5318,Sumba Barat Daya,Nusa Tenggara Timur,Kabupaten,47.5,-0.7499999999999964,45.849999999999994
+stunting,5321,Malaka,Nusa Tenggara Timur,Kabupaten,47.7,-0.7499999999999964,45.849999999999994
+stunting,9403,Paniai,Papua Tengah,Kabupaten,49.59,-0.7499999999999964,45.849999999999994
+stunting,9406,Dogiyai,Papua Tengah,Kabupaten,51.11,-0.7499999999999964,45.849999999999994
+stunting,9407,Intan Jaya,Papua Tengah,Kabupaten,65.04,-0.7499999999999964,45.849999999999994
+stunting,9408,Deiyai,Papua Tengah,Kabupaten,50.2,-0.7499999999999964,45.849999999999994
+stunting,9504,Tolikara,Papua Pegunungan,Kabupaten,51.64,-0.7499999999999964,45.849999999999994

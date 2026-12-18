@@ -1,0 +1,284 @@
+{
+  "judul": "Pengelompokan Kabupaten/Kota di Indonesia Berdasarkan Indikator Ketahanan Pangan Menggunakan Algoritma K-Means (Native)",
+  "penulis": "Danil Amrulloh",
+  "nim": "362458302131",
+  "unit_analisis": "514 kabupaten/kota di 38 provinsi",
+  "periode": 2025,
+  "implementasi": "Native Python + NumPy (tanpa scikit-learn)",
+  "features": [
+    "ncp",
+    "energi",
+    "prohe",
+    "cbpd",
+    "miskin",
+    "cvharga",
+    "pou",
+    "rlsp",
+    "tnpair",
+    "amanpangan",
+    "pph",
+    "stunting"
+  ],
+  "indikator": {
+    "ncp": {
+      "nama": "Rasio konsumsi normatif terhadap ketersediaan pangan",
+      "satuan": "rasio",
+      "arah": "rendah lebih baik",
+      "aspek": "Ketersediaan"
+    },
+    "energi": {
+      "nama": "Rasio ketersediaan energi per kapita per hari",
+      "satuan": "%",
+      "arah": "tinggi lebih baik",
+      "aspek": "Ketersediaan"
+    },
+    "prohe": {
+      "nama": "Rasio ketersediaan protein hewani per kapita per hari",
+      "satuan": "%",
+      "arah": "tinggi lebih baik",
+      "aspek": "Ketersediaan"
+    },
+    "cbpd": {
+      "nama": "Rasio pemenuhan Cadangan Beras Pemerintah Daerah",
+      "satuan": "%",
+      "arah": "tinggi lebih baik",
+      "aspek": "Ketersediaan"
+    },
+    "miskin": {
+      "nama": "Persentase penduduk di bawah garis kemiskinan",
+      "satuan": "%",
+      "arah": "rendah lebih baik",
+      "aspek": "Keterjangkauan"
+    },
+    "cvharga": {
+      "nama": "Koefisien variasi harga pangan",
+      "satuan": "%",
+      "arah": "rendah lebih baik",
+      "aspek": "Keterjangkauan"
+    },
+    "pou": {
+      "nama": "Prevalence of Undernourishment (PoU)",
+      "satuan": "%",
+      "arah": "rendah lebih baik",
+      "aspek": "Keterjangkauan"
+    },
+    "rlsp": {
+      "nama": "Rata-rata lama sekolah perempuan usia >15 tahun",
+      "satuan": "tahun",
+      "arah": "tinggi lebih baik",
+      "aspek": "Pemanfaatan"
+    },
+    "tnpair": {
+      "nama": "Rumah tangga tanpa akses air bersih",
+      "satuan": "%",
+      "arah": "rendah lebih baik",
+      "aspek": "Pemanfaatan"
+    },
+    "amanpangan": {
+      "nama": "Persentase skor keamanan pangan",
+      "satuan": "%",
+      "arah": "tinggi lebih baik",
+      "aspek": "Pemanfaatan"
+    },
+    "pph": {
+      "nama": "Skor Pola Pangan Harapan (PPH)",
+      "satuan": "skor",
+      "arah": "tinggi lebih baik",
+      "aspek": "Pemanfaatan"
+    },
+    "stunting": {
+      "nama": "Prevalensi balita stunting",
+      "satuan": "%",
+      "arah": "rendah lebih baik",
+      "aspek": "Pemanfaatan"
+    }
+  },
+  "k": 2,
+  "seed": 42,
+  "n_init": 50,
+  "max_iter": 300,
+  "init": "k-means++",
+  "cluster_sizes": {
+    "0": 422,
+    "1": 92
+  },
+  "metrik": {
+    "silhouette": 0.3347234785699661,
+    "wcss": 4678.258573472482,
+    "ari_enam_kelompok_ikp": 0.22565562667138464,
+    "nmi_enam_kelompok_ikp": 0.35386011529609096,
+    "ari_biner_kerentanan": 0.7878878057865251,
+    "nmi_biner_kerentanan": 0.6377687639425745
+  },
+  "k_evaluation": [
+    {
+      "k": 2,
+      "wcss": 4678.258573472482,
+      "silhouette": 0.3347234785699661
+    },
+    {
+      "k": 3,
+      "wcss": 4074.454166637983,
+      "silhouette": 0.1820068052459431
+    },
+    {
+      "k": 4,
+      "wcss": 3621.497815223842,
+      "silhouette": 0.18883246312356372
+    },
+    {
+      "k": 5,
+      "wcss": 3373.8536747157177,
+      "silhouette": 0.14693348678425386
+    },
+    {
+      "k": 6,
+      "wcss": 3172.5924878016444,
+      "silhouette": 0.1428500787479739
+    },
+    {
+      "k": 7,
+      "wcss": 2996.5730456980164,
+      "silhouette": 0.14869832510897768
+    },
+    {
+      "k": 8,
+      "wcss": 2846.610728948057,
+      "silhouette": 0.15437178729484174
+    },
+    {
+      "k": 9,
+      "wcss": 2724.590494221749,
+      "silhouette": 0.1498233878611202
+    },
+    {
+      "k": 10,
+      "wcss": 2615.4435223229157,
+      "silhouette": 0.14125031361431642
+    }
+  ],
+  "centroid_raw": {
+    "0": {
+      "ncp": 2.9696445497630335,
+      "energi": 97.8608056872038,
+      "prohe": 93.70362559241707,
+      "cbpd": 45.10620853080569,
+      "miskin": 8.785924170616113,
+      "cvharga": 5.64850710900474,
+      "pou": 8.413317535545024,
+      "rlsp": 9.17850710900474,
+      "tnpair": 23.072298578199053,
+      "amanpangan": 61.50862559241706,
+      "pph": 88.1264691943128,
+      "stunting": 20.929620853080568
+    },
+    "1": {
+      "ncp": 5.050978260869565,
+      "energi": 87.22565217391305,
+      "prohe": 69.0938043478261,
+      "cbpd": 5.955760869565218,
+      "miskin": 22.101739130434783,
+      "cvharga": 6.408913043478261,
+      "pou": 23.31021739130435,
+      "rlsp": 7.940434782608696,
+      "tnpair": 48.041413043478265,
+      "amanpangan": 25.66804347826087,
+      "pph": 71.45119565217392,
+      "stunting": 32.20086956521739
+    }
+  },
+  "centroid_zscore": {
+    "0": {
+      "ncp": -0.10110589849541168,
+      "energi": 0.21434799012005534,
+      "prohe": 0.22184743671953683,
+      "cbpd": 0.17177466153484205,
+      "miskin": -0.3373074786229321,
+      "cvharga": -0.06537880305345131,
+      "pou": -0.30569360718819616,
+      "rlsp": 0.14306899656549493,
+      "tnpair": -0.22083681803342298,
+      "amanpangan": 0.22083321880459056,
+      "pph": 0.34026279247102315,
+      "stunting": -0.22735440663031578
+    },
+    "1": {
+      "ncp": 0.4637683604898223,
+      "energi": -0.9832049112028566,
+      "prohe": -1.0176045466917882,
+      "cbpd": -0.7879229039967772,
+      "miskin": 1.5472147389008388,
+      "cvharga": 0.2998897270495262,
+      "pou": 1.4022032851458566,
+      "rlsp": -0.6562512668547729,
+      "tnpair": 1.012968882718527,
+      "amanpangan": -1.0129523732123615,
+      "pph": -1.5607706350301218,
+      "stunting": 1.0428647782390594
+    }
+  },
+  "profil_rata_rata_nasional": {
+    "ncp": 3.3421789883268485,
+    "energi": 95.95723735408559,
+    "prohe": 89.29875486381323,
+    "cbpd": 38.09873540856031,
+    "miskin": 11.169299610894942,
+    "cvharga": 5.784610894941634,
+    "pou": 11.079688715953308,
+    "rlsp": 8.956906614785993,
+    "tnpair": 27.54147859922179,
+    "amanpangan": 55.09357976653696,
+    "pph": 85.14178988326847,
+    "stunting": 22.947042801556417
+  },
+  "indikator_pembeda": [
+    {
+      "indikator": "pph",
+      "eta_squared_cluster": 0.5310721746821201
+    },
+    {
+      "indikator": "miskin",
+      "eta_squared_cluster": 0.5218871024668799
+    },
+    {
+      "indikator": "pou",
+      "eta_squared_cluster": 0.4286445802473757
+    },
+    {
+      "indikator": "stunting",
+      "eta_squared_cluster": 0.23709990285219815
+    },
+    {
+      "indikator": "prohe",
+      "eta_squared_cluster": 0.22575296027771963
+    },
+    {
+      "indikator": "tnpair",
+      "eta_squared_cluster": 0.2237008248264312
+    },
+    {
+      "indikator": "amanpangan",
+      "eta_squared_cluster": 0.2236935330722348
+    },
+    {
+      "indikator": "energi",
+      "eta_squared_cluster": 0.21074799659250001
+    },
+    {
+      "indikator": "cbpd",
+      "eta_squared_cluster": 0.13534519014959628
+    },
+    {
+      "indikator": "rlsp",
+      "eta_squared_cluster": 0.0938892102437474
+    },
+    {
+      "indikator": "ncp",
+      "eta_squared_cluster": 0.04688971678106737
+    },
+    {
+      "indikator": "cvharga",
+      "eta_squared_cluster": 0.019606431402524258
+    }
+  ]
+}

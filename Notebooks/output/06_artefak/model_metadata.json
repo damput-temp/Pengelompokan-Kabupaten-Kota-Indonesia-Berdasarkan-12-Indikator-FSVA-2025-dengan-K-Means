@@ -1,0 +1,57 @@
+{
+  "judul": "Pengelompokan Kabupaten/Kota Indonesia Berdasarkan 12 Indikator FSVA 2025 dengan K-Means (Native)",
+  "penulis": "Danil Amrulloh",
+  "nim": "362458302131",
+  "unit_analisis": "514 kabupaten/kota di 38 provinsi",
+  "periode_utama": 2025,
+  "periode_robustness": 2024,
+  "implementasi": "Python + NumPy Native (tanpa scikit-learn)",
+  "features": [
+    "ncp",
+    "energi",
+    "prohe",
+    "cbpd",
+    "miskin",
+    "cvharga",
+    "pou",
+    "rlsp",
+    "tnpair",
+    "amanpangan",
+    "pph",
+    "stunting"
+  ],
+  "jumlah_fitur": 12,
+  "missing": 0,
+  "duplikasi_kode": 0,
+  "outlier_iqr": 178,
+  "outlier_dihapus": 0,
+  "k": 2,
+  "seed": 42,
+  "n_init": 50,
+  "max_iter": 300,
+  "init": "k-means++",
+  "silhouette_2025": 0.3347234785699661,
+  "wcss_2025": 4678.258573472482,
+  "mean_ari_seed": 1.0,
+  "min_ari_seed": 1.0,
+  "silhouette_2024": 0.2994361447712058,
+  "cluster_sizes": {
+    "0": 422,
+    "1": 92
+  },
+  "ari_nmi_enam_kelompok": {
+    "ari": 0.22565562667138464,
+    "nmi": 0.35386011529609096
+  },
+  "ari_nmi_biner": {
+    "ari": 0.7878878057865251,
+    "nmi": 0.6377687639425745
+  },
+  "indikator_pembeda_utama": [
+    "pph",
+    "miskin",
+    "pou",
+    "stunting",
+    "prohe"
+  ]
+}

@@ -1,0 +1,515 @@
+﻿kode_bps,nama,provinsi,tipe,cluster,ikp
+1101,Aceh Selatan,Aceh,Kabupaten,1,70.131453804918
+1102,Aceh Tenggara,Aceh,Kabupaten,0,64.978728917464
+1103,Aceh Timur,Aceh,Kabupaten,0,67.799877784986
+1104,Aceh Tengah,Aceh,Kabupaten,0,67.61600289564
+1105,Aceh Barat,Aceh,Kabupaten,0,68.775116735438
+1106,Aceh Besar,Aceh,Kabupaten,0,71.734382935429
+1107,Pidie,Aceh,Kabupaten,1,62.52055616933
+1108,Aceh Utara,Aceh,Kabupaten,0,65.609513356945
+1109,Simeulue,Aceh,Kabupaten,1,57.464681309105
+1110,Aceh Singkil,Aceh,Kabupaten,0,58.068041741498
+1111,Bireuen,Aceh,Kabupaten,0,71.739578328842
+1112,Aceh Barat Daya,Aceh,Kabupaten,0,62.737337471583
+1113,Gayo Lues,Aceh,Kabupaten,0,69.357710240692
+1114,Aceh Jaya,Aceh,Kabupaten,0,79.806122036837
+1115,Nagan Raya,Aceh,Kabupaten,0,72.230605675877
+1116,Aceh Tamiang,Aceh,Kabupaten,0,72.410639387381
+1117,Bener Meriah,Aceh,Kabupaten,0,64.700921091665
+1118,Pidie Jaya,Aceh,Kabupaten,0,64.995056389422
+1171,Kota Banda Aceh,Aceh,Kota,0,74.787123859222
+1172,Kota Sabang,Aceh,Kota,0,64.923768288409
+1173,Kota Lhokseumawe,Aceh,Kota,0,69.037958722586
+1174,Kota Langsa,Aceh,Kota,0,68.63558612035
+1175,Kota Subulussalam,Aceh,Kota,0,59.494365088279
+1201,Tapanuli Tengah,Sumatera Utara,Kabupaten,0,65.058413362419
+1202,Tapanuli Utara,Sumatera Utara,Kabupaten,0,76.666946651139
+1203,Tapanuli Selatan,Sumatera Utara,Kabupaten,0,68.665334834961
+1204,Nias,Sumatera Utara,Kabupaten,1,61.601012035685
+1205,Langkat,Sumatera Utara,Kabupaten,0,70.838959983377
+1206,Karo,Sumatera Utara,Kabupaten,0,78.287274337728
+1207,Deli Serdang,Sumatera Utara,Kabupaten,0,76.512974026348
+1208,Simalungun,Sumatera Utara,Kabupaten,0,75.034539058883
+1209,Asahan,Sumatera Utara,Kabupaten,0,69.318847578302
+1210,Labuhanbatu,Sumatera Utara,Kabupaten,0,67.048549061471
+1211,Dairi,Sumatera Utara,Kabupaten,0,71.089867607365
+1212,Toba,Sumatera Utara,Kabupaten,0,77.509632941015
+1213,Mandailing Natal,Sumatera Utara,Kabupaten,0,66.050135449237
+1214,Nias Selatan,Sumatera Utara,Kabupaten,1,57.499117156744
+1215,Pakpak Bharat,Sumatera Utara,Kabupaten,0,72.00983933703
+1216,Humbang Hasundutan,Sumatera Utara,Kabupaten,0,76.245619585149
+1217,Samosir,Sumatera Utara,Kabupaten,0,74.130012152663
+1218,Serdang Bedagai,Sumatera Utara,Kabupaten,0,76.064678354892
+1219,Batu Bara,Sumatera Utara,Kabupaten,0,68.831148520077
+1220,Padang Lawas Utara,Sumatera Utara,Kabupaten,0,67.692559380398
+1221,Padang Lawas,Sumatera Utara,Kabupaten,0,72.465622524156
+1222,Labuhanbatu Selatan,Sumatera Utara,Kabupaten,0,63.274643882087
+1223,Labuhanbatu Utara,Sumatera Utara,Kabupaten,0,72.698681340241
+1224,Nias Utara,Sumatera Utara,Kabupaten,1,59.648941709604
+1225,Nias Barat,Sumatera Utara,Kabupaten,1,51.728375114597
+1271,Kota Medan,Sumatera Utara,Kota,0,71.852471791481
+1272,Kota Pematangsiantar,Sumatera Utara,Kota,0,77.19342943448
+1273,Kota Sibolga,Sumatera Utara,Kota,0,63.340327361907
+1274,Kota Tanjung Balai,Sumatera Utara,Kota,0,66.444797318787
+1275,Kota Binjai,Sumatera Utara,Kota,0,72.746042067451
+1276,Kota Tebing Tinggi,Sumatera Utara,Kota,0,73.345041904513
+1277,Kota Padang Sidempuan,Sumatera Utara,Kota,0,75.83413631135
+1278,Kota Gunungsitoli,Sumatera Utara,Kota,1,59.777845688425
+1301,Pesisir Selatan,Sumatera Barat,Kabupaten,0,76.529407397644
+1302,Solok,Sumatera Barat,Kabupaten,0,73.083534726023
+1303,Sijunjung,Sumatera Barat,Kabupaten,0,73.702271900948
+1304,Tanah Datar,Sumatera Barat,Kabupaten,0,78.342121113574
+1305,Padang Pariaman,Sumatera Barat,Kabupaten,0,70.853957292928
+1306,Agam,Sumatera Barat,Kabupaten,0,74.370323072425
+1307,Lima Puluh Kota,Sumatera Barat,Kabupaten,0,80.360568088005
+1308,Pasaman,Sumatera Barat,Kabupaten,0,76.427418561716
+1309,Kepulauan Mentawai,Sumatera Barat,Kabupaten,0,68.631847162457
+1310,Dharmasraya,Sumatera Barat,Kabupaten,0,75.06465422545
+1311,Solok Selatan,Sumatera Barat,Kabupaten,0,78.415111964679
+1312,Pasaman Barat,Sumatera Barat,Kabupaten,0,78.502018182818
+1371,Kota Padang,Sumatera Barat,Kota,0,75.986381350796
+1372,Kota Solok,Sumatera Barat,Kota,0,83.3389496503
+1373,Kota Sawahlunto,Sumatera Barat,Kota,0,77.500849859067
+1374,Kota Padang Panjang,Sumatera Barat,Kota,0,74.370902745771
+1375,Kota Bukittinggi,Sumatera Barat,Kota,0,71.546244733661
+1376,Kota Payakumbuh,Sumatera Barat,Kota,0,85.902891691862
+1377,Kota Pariaman,Sumatera Barat,Kota,0,73.931506203697
+1401,Kampar,Riau,Kabupaten,0,66.132785940249
+1402,Indragiri Hulu,Riau,Kabupaten,0,73.454613377644
+1403,Bengkalis,Riau,Kabupaten,0,74.712776644209
+1404,Indragiri Hilir,Riau,Kabupaten,0,66.950768276107
+1405,Pelalawan,Riau,Kabupaten,0,73.682808152964
+1406,Rokan Hulu,Riau,Kabupaten,0,66.363251912273
+1407,Rokan Hilir,Riau,Kabupaten,0,63.016334218317
+1408,Siak,Riau,Kabupaten,0,75.730058831984
+1409,Kuantan Singingi,Riau,Kabupaten,0,70.463663177177
+1410,Kepulauan Meranti,Riau,Kabupaten,0,63.874650549502
+1471,Kota Pekanbaru,Riau,Kota,0,73.403195754945
+1472,Kota Dumai,Riau,Kota,0,66.683159952122
+1501,Kerinci,Jambi,Kabupaten,0,76.39463019962
+1502,Merangin,Jambi,Kabupaten,0,68.233980392909
+1503,Sarolangun,Jambi,Kabupaten,0,69.887728264797
+1504,Batanghari,Jambi,Kabupaten,0,74.215758181035
+1505,Muaro Jambi,Jambi,Kabupaten,0,81.474074081844
+1506,Tanjung Jabung Barat,Jambi,Kabupaten,0,71.912169781901
+1507,Tanjung Jabung Timur,Jambi,Kabupaten,0,73.005362110258
+1508,Bungo,Jambi,Kabupaten,0,78.785917526551
+1509,Tebo,Jambi,Kabupaten,0,70.845430872831
+1571,Kota Jambi,Jambi,Kota,0,74.441269504203
+1572,Kota Sungai Penuh,Jambi,Kota,0,78.159362075127
+1601,Ogan Komering Ulu,Sumatera Selatan,Kabupaten,0,77.007765003755
+1602,Ogan Komering Ilir,Sumatera Selatan,Kabupaten,0,76.608238950026
+1603,Muara Enim,Sumatera Selatan,Kabupaten,0,77.201683824482
+1604,Lahat,Sumatera Selatan,Kabupaten,0,78.417253688782
+1605,Musi Rawas,Sumatera Selatan,Kabupaten,0,78.666215191016
+1606,Musi Banyuasin,Sumatera Selatan,Kabupaten,0,73.773545864811
+1607,Banyuasin,Sumatera Selatan,Kabupaten,0,79.253492883837
+1608,Ogan Komering Ulu Timur,Sumatera Selatan,Kabupaten,0,76.10377441577
+1609,Ogan Komering Ulu Selatan,Sumatera Selatan,Kabupaten,0,76.165745152777
+1610,Ogan Ilir,Sumatera Selatan,Kabupaten,0,77.698551555585
+1611,Empat Lawang,Sumatera Selatan,Kabupaten,0,70.975789474953
+1612,Penukal Abab Lematang Ilir,Sumatera Selatan,Kabupaten,0,72.737880395652
+1613,Musi Rawas Utara,Sumatera Selatan,Kabupaten,0,65.129927257229
+1671,Kota Palembang,Sumatera Selatan,Kota,0,76.948984474552
+1672,Kota Pagar Alam,Sumatera Selatan,Kota,0,74.41257525383
+1673,Kota Lubuk Linggau,Sumatera Selatan,Kota,0,78.288517912248
+1674,Kota Prabumulih,Sumatera Selatan,Kota,0,71.453306832373
+1701,Bengkulu Selatan,Bengkulu,Kabupaten,0,66.088109748794
+1702,Rejang Lebong,Bengkulu,Kabupaten,0,65.986844331169
+1703,Bengkulu Utara,Bengkulu,Kabupaten,0,64.639640866593
+1704,Kaur,Bengkulu,Kabupaten,0,64.369300060593
+1705,Seluma,Bengkulu,Kabupaten,0,67.395938998896
+1706,Muko Muko,Bengkulu,Kabupaten,0,71.115654110357
+1707,Lebong,Bengkulu,Kabupaten,0,68.920293298912
+1708,Kepahiang,Bengkulu,Kabupaten,0,63.811030423109
+1709,Bengkulu Tengah,Bengkulu,Kabupaten,0,67.414861292805
+1771,Kota Bengkulu,Bengkulu,Kota,0,63.231703104521
+1801,Lampung Selatan,Lampung,Kabupaten,0,82.117369666669
+1802,Lampung Tengah,Lampung,Kabupaten,0,70.149026987014
+1803,Lampung Utara,Lampung,Kabupaten,0,63.995812348857
+1804,Lampung Barat,Lampung,Kabupaten,0,74.496764201028
+1805,Tulang Bawang,Lampung,Kabupaten,0,71.683508490911
+1806,Tanggamus,Lampung,Kabupaten,0,73.599675978593
+1807,Lampung Timur,Lampung,Kabupaten,0,70.84376242484
+1808,Way Kanan,Lampung,Kabupaten,0,77.124952838566
+1809,Pesawaran,Lampung,Kabupaten,0,71.912369257745
+1810,Pringsewu,Lampung,Kabupaten,0,71.146042601432
+1811,Mesuji,Lampung,Kabupaten,0,70.692277119714
+1812,Tulang Bawang Barat,Lampung,Kabupaten,0,65.49994129847
+1813,Pesisir Barat,Lampung,Kabupaten,0,70.697873379087
+1871,Kota Bandar Lampung,Lampung,Kota,0,67.049631214909
+1872,Kota Metro,Lampung,Kota,0,82.861604991334
+1901,Bangka,Kepulauan Bangka Belitung,Kabupaten,0,83.310813268639
+1902,Belitung,Kepulauan Bangka Belitung,Kabupaten,0,72.975854932399
+1903,Bangka Selatan,Kepulauan Bangka Belitung,Kabupaten,0,75.257732295948
+1904,Bangka Tengah,Kepulauan Bangka Belitung,Kabupaten,0,73.893860629412
+1905,Bangka Barat,Kepulauan Bangka Belitung,Kabupaten,0,72.24072517092
+1906,Belitung Timur,Kepulauan Bangka Belitung,Kabupaten,0,75.020120821801
+1971,Kota Pangkal Pinang,Kepulauan Bangka Belitung,Kota,0,77.074416402451
+2101,Bintan,Kepulauan Riau,Kabupaten,0,71.487637739231
+2102,Karimun,Kepulauan Riau,Kabupaten,0,71.998652740279
+2103,Natuna,Kepulauan Riau,Kabupaten,0,67.979952911028
+2104,Lingga,Kepulauan Riau,Kabupaten,0,58.263392295089
+2105,Kepulauan Anambas,Kepulauan Riau,Kabupaten,0,63.871088003847
+2171,Kota Batam,Kepulauan Riau,Kota,0,74.651493991714
+2172,Kota Tanjung Pinang,Kepulauan Riau,Kota,0,78.316443224525
+3101,Adm. Kep. Seribu,DKI Jakarta,Kabupaten,0,62.053066779818
+3171,Kota Adm. Jakarta Pusat,DKI Jakarta,Kota,0,70.436858534208
+3172,Kota Adm. Jakarta Utara,DKI Jakarta,Kota,0,69.833982950747
+3173,Kota Adm. Jakarta Barat,DKI Jakarta,Kota,0,70.574034383555
+3174,Kota Adm. Jakarta Selatan,DKI Jakarta,Kota,0,71.874425250394
+3175,Kota Adm. Jakarta Timur,DKI Jakarta,Kota,0,72.465683041243
+3201,Bogor,Jawa Barat,Kabupaten,0,72.906502720272
+3202,Sukabumi,Jawa Barat,Kabupaten,0,72.313925602071
+3203,Cianjur,Jawa Barat,Kabupaten,0,74.010603011734
+3204,Bandung,Jawa Barat,Kabupaten,0,68.000791265764
+3205,Garut,Jawa Barat,Kabupaten,0,75.286404806193
+3206,Tasikmalaya,Jawa Barat,Kabupaten,0,69.726765344272
+3207,Ciamis,Jawa Barat,Kabupaten,0,74.303626867603
+3208,Kuningan,Jawa Barat,Kabupaten,0,67.027330978769
+3209,Cirebon,Jawa Barat,Kabupaten,0,73.247191132262
+3210,Majalengka,Jawa Barat,Kabupaten,0,69.38357720446
+3211,Sumedang,Jawa Barat,Kabupaten,0,74.164033824652
+3212,Indramayu,Jawa Barat,Kabupaten,0,76.535414119804
+3213,Subang,Jawa Barat,Kabupaten,0,74.541362308296
+3214,Purwakarta,Jawa Barat,Kabupaten,0,71.732938487163
+3215,Karawang,Jawa Barat,Kabupaten,0,74.447147368722
+3216,Bekasi,Jawa Barat,Kabupaten,0,74.558322332696
+3217,Bandung Barat,Jawa Barat,Kabupaten,0,68.920445690071
+3218,Pangandaran,Jawa Barat,Kabupaten,0,76.318380881004
+3271,Kota Bogor,Jawa Barat,Kota,0,66.734849049908
+3272,Kota Sukabumi,Jawa Barat,Kota,0,71.873159568565
+3273,Kota Bandung,Jawa Barat,Kota,0,71.774534468919
+3274,Kota Cirebon,Jawa Barat,Kota,0,68.504936318608
+3275,Kota Bekasi,Jawa Barat,Kota,0,72.068640375286
+3276,Kota Depok,Jawa Barat,Kota,0,68.412026992095
+3277,Kota Cimahi,Jawa Barat,Kota,0,72.456561435173
+3278,Kota Tasikmalaya,Jawa Barat,Kota,0,78.808789250413
+3279,Kota Banjar,Jawa Barat,Kota,0,83.822437751751
+3301,Cilacap,Jawa Tengah,Kabupaten,0,68.395955718199
+3302,Banyumas,Jawa Tengah,Kabupaten,0,69.602735809448
+3303,Purbalingga,Jawa Tengah,Kabupaten,0,68.804351821545
+3304,Banjarnegara,Jawa Tengah,Kabupaten,0,70.266560653784
+3305,Kebumen,Jawa Tengah,Kabupaten,0,67.651954501215
+3306,Purworejo,Jawa Tengah,Kabupaten,0,68.269532823142
+3307,Wonosobo,Jawa Tengah,Kabupaten,0,72.030160651635
+3308,Magelang,Jawa Tengah,Kabupaten,0,68.900125946826
+3309,Boyolali,Jawa Tengah,Kabupaten,0,68.312167737576
+3310,Klaten,Jawa Tengah,Kabupaten,0,68.018473452093
+3311,Sukoharjo,Jawa Tengah,Kabupaten,0,70.704604028818
+3312,Wonogiri,Jawa Tengah,Kabupaten,0,69.737933581618
+3313,Karanganyar,Jawa Tengah,Kabupaten,0,68.245858541228
+3314,Sragen,Jawa Tengah,Kabupaten,0,71.991175816081
+3315,Grobogan,Jawa Tengah,Kabupaten,0,70.874420128858
+3316,Blora,Jawa Tengah,Kabupaten,0,70.948658592756
+3317,Rembang,Jawa Tengah,Kabupaten,0,72.2152053487
+3318,Pati,Jawa Tengah,Kabupaten,0,75.602122106699
+3319,Kudus,Jawa Tengah,Kabupaten,0,73.912957010724
+3320,Jepara,Jawa Tengah,Kabupaten,0,74.818262875794
+3321,Demak,Jawa Tengah,Kabupaten,0,75.787682903802
+3322,Semarang,Jawa Tengah,Kabupaten,0,70.644201241404
+3323,Temanggung,Jawa Tengah,Kabupaten,0,69.266354183586
+3324,Kendal,Jawa Tengah,Kabupaten,0,71.50957457843
+3325,Batang,Jawa Tengah,Kabupaten,0,73.415455658487
+3326,Pekalongan,Jawa Tengah,Kabupaten,0,72.89792223517
+3327,Pemalang,Jawa Tengah,Kabupaten,0,72.220564949485
+3328,Tegal,Jawa Tengah,Kabupaten,0,70.279289195267
+3329,Brebes,Jawa Tengah,Kabupaten,0,75.770794731547
+3371,Kota Magelang,Jawa Tengah,Kota,0,69.523923830004
+3372,Kota Surakarta,Jawa Tengah,Kota,0,64.580153011381
+3373,Kota Salatiga,Jawa Tengah,Kota,0,77.820805079117
+3374,Kota Semarang,Jawa Tengah,Kota,0,66.211774907002
+3375,Kota Pekalongan,Jawa Tengah,Kota,0,68.045613882239
+3376,Kota Tegal,Jawa Tengah,Kota,0,68.68586688101
+3401,Kulon Progo,DI Yogyakarta,Kabupaten,0,67.640479295314
+3402,Bantul,DI Yogyakarta,Kabupaten,0,74.299326253323
+3403,Gunungkidul,DI Yogyakarta,Kabupaten,0,70.471372743197
+3404,Sleman,DI Yogyakarta,Kabupaten,0,83.841283499015
+3471,Kota Yogyakarta,DI Yogyakarta,Kota,0,74.22617889567
+3501,Pacitan,Jawa Timur,Kabupaten,0,70.736320323594
+3502,Ponorogo,Jawa Timur,Kabupaten,0,69.504794571992
+3503,Trenggalek,Jawa Timur,Kabupaten,0,72.027728907009
+3504,Tulungagung,Jawa Timur,Kabupaten,0,74.933476214768
+3505,Blitar,Jawa Timur,Kabupaten,0,64.871756346824
+3506,Kediri,Jawa Timur,Kabupaten,0,70.433412551787
+3507,Malang,Jawa Timur,Kabupaten,0,70.692069257269
+3508,Lumajang,Jawa Timur,Kabupaten,0,73.419894263003
+3509,Jember,Jawa Timur,Kabupaten,0,67.672601026699
+3510,Banyuwangi,Jawa Timur,Kabupaten,0,73.224346238866
+3511,Bondowoso,Jawa Timur,Kabupaten,0,67.542900867154
+3512,Situbondo,Jawa Timur,Kabupaten,0,70.487803947755
+3513,Probolinggo,Jawa Timur,Kabupaten,1,63.642361996213
+3514,Pasuruan,Jawa Timur,Kabupaten,0,71.938844766119
+3515,Sidoarjo,Jawa Timur,Kabupaten,0,74.632761616431
+3516,Mojokerto,Jawa Timur,Kabupaten,0,83.018103179139
+3517,Jombang,Jawa Timur,Kabupaten,0,72.843785876274
+3518,Nganjuk,Jawa Timur,Kabupaten,0,71.415042471769
+3519,Madiun,Jawa Timur,Kabupaten,0,73.994299180008
+3520,Magetan,Jawa Timur,Kabupaten,0,75.278199330293
+3521,Ngawi,Jawa Timur,Kabupaten,0,70.098281158098
+3522,Bojonegoro,Jawa Timur,Kabupaten,0,71.947905681445
+3523,Tuban,Jawa Timur,Kabupaten,0,73.655132938881
+3524,Lamongan,Jawa Timur,Kabupaten,0,75.187131788755
+3525,Gresik,Jawa Timur,Kabupaten,0,77.823473131249
+3526,Bangkalan,Jawa Timur,Kabupaten,0,62.868080710784
+3527,Sampang,Jawa Timur,Kabupaten,1,63.854947732552
+3528,Pamekasan,Jawa Timur,Kabupaten,1,63.961247752606
+3529,Sumenep,Jawa Timur,Kabupaten,0,73.785156410817
+3571,Kota Kediri,Jawa Timur,Kota,0,64.713403672832
+3572,Kota Blitar,Jawa Timur,Kota,0,64.855635707441
+3573,Kota Malang,Jawa Timur,Kota,0,63.074325848097
+3574,Kota Probolinggo,Jawa Timur,Kota,0,69.500321628134
+3575,Kota Pasuruan,Jawa Timur,Kota,0,70.828851382992
+3576,Kota Mojokerto,Jawa Timur,Kota,0,64.658617841879
+3577,Kota Madiun,Jawa Timur,Kota,0,76.672702472624
+3578,Kota Surabaya,Jawa Timur,Kota,0,70.798964702669
+3579,Kota Batu,Jawa Timur,Kota,0,73.989517692488
+3601,Pandeglang,Banten,Kabupaten,0,67.943533605656
+3602,Lebak,Banten,Kabupaten,0,72.07252665653
+3603,Tangerang,Banten,Kabupaten,0,78.414663281499
+3604,Serang,Banten,Kabupaten,0,80.623379483298
+3671,Kota Tangerang,Banten,Kota,0,80.998626886618
+3672,Kota Cilegon,Banten,Kota,0,77.008614077005
+3673,Kota Serang,Banten,Kota,0,76.255011105389
+3674,Kota Tangerang Selatan,Banten,Kota,0,77.34706904665
+5101,Jembrana,Bali,Kabupaten,0,77.179537444433
+5102,Tabanan,Bali,Kabupaten,0,79.369229434759
+5103,Badung,Bali,Kabupaten,0,81.678900933361
+5104,Gianyar,Bali,Kabupaten,0,78.352051709868
+5105,Klungkung,Bali,Kabupaten,0,76.86585895169
+5106,Bangli,Bali,Kabupaten,0,73.472112406065
+5107,Karangasem,Bali,Kabupaten,0,74.244925542289
+5108,Buleleng,Bali,Kabupaten,0,72.689771082391
+5171,Kota Denpasar,Bali,Kota,0,78.841543065817
+5201,Lombok Barat,Nusa Tenggara Barat,Kabupaten,0,74.595142168008
+5202,Lombok Tengah,Nusa Tenggara Barat,Kabupaten,0,76.379110054211
+5203,Lombok Timur,Nusa Tenggara Barat,Kabupaten,0,76.560994430918
+5204,Sumbawa,Nusa Tenggara Barat,Kabupaten,0,75.143898683188
+5205,Dompu,Nusa Tenggara Barat,Kabupaten,0,74.380211571752
+5206,Bima,Nusa Tenggara Barat,Kabupaten,0,70.363285795877
+5207,Sumbawa Barat,Nusa Tenggara Barat,Kabupaten,0,83.02747636196
+5208,Lombok Utara,Nusa Tenggara Barat,Kabupaten,0,77.274496092115
+5271,Kota Mataram,Nusa Tenggara Barat,Kota,0,75.204176637441
+5272,Kota Bima,Nusa Tenggara Barat,Kota,0,74.999546414831
+5301,Kupang,Nusa Tenggara Timur,Kabupaten,1,55.320674834702
+5302,Timor Tengah Selatan,Nusa Tenggara Timur,Kabupaten,1,55.225069994114
+5303,Timor Tengah Utara,Nusa Tenggara Timur,Kabupaten,1,52.990225035475
+5304,Belu,Nusa Tenggara Timur,Kabupaten,1,55.576054633552
+5305,Alor,Nusa Tenggara Timur,Kabupaten,1,54.070748247721
+5306,Flores Timur,Nusa Tenggara Timur,Kabupaten,1,58.791602525938
+5307,Sikka,Nusa Tenggara Timur,Kabupaten,1,57.513064246049
+5308,Ende,Nusa Tenggara Timur,Kabupaten,1,60.25247450406
+5309,Ngada,Nusa Tenggara Timur,Kabupaten,0,62.420619007977
+5310,Manggarai,Nusa Tenggara Timur,Kabupaten,1,58.195231321962
+5311,Sumba Timur,Nusa Tenggara Timur,Kabupaten,1,62.30755702607
+5312,Sumba Barat,Nusa Tenggara Timur,Kabupaten,1,54.990256694253
+5313,Lembata,Nusa Tenggara Timur,Kabupaten,1,55.28119313978
+5314,Rote Ndao,Nusa Tenggara Timur,Kabupaten,1,51.239345540233
+5315,Manggarai Barat,Nusa Tenggara Timur,Kabupaten,1,62.895757377146
+5316,Nagekeo,Nusa Tenggara Timur,Kabupaten,1,54.18666009151
+5317,Sumba Tengah,Nusa Tenggara Timur,Kabupaten,1,50.851938560475
+5318,Sumba Barat Daya,Nusa Tenggara Timur,Kabupaten,1,48.635737584062
+5319,Manggarai Timur,Nusa Tenggara Timur,Kabupaten,1,50.119257286432
+5320,Sabu Raijua,Nusa Tenggara Timur,Kabupaten,1,62.555958693354
+5321,Malaka,Nusa Tenggara Timur,Kabupaten,1,57.885900649667
+5371,Kota Kupang,Nusa Tenggara Timur,Kota,1,57.151831151176
+6101,Sambas,Kalimantan Barat,Kabupaten,0,67.31957990497
+6102,Mempawah,Kalimantan Barat,Kabupaten,0,73.091425391841
+6103,Sanggau,Kalimantan Barat,Kabupaten,0,73.256519052527
+6104,Ketapang,Kalimantan Barat,Kabupaten,0,68.171029946649
+6105,Sintang,Kalimantan Barat,Kabupaten,0,76.170045164229
+6106,Kapuas Hulu,Kalimantan Barat,Kabupaten,0,71.689662885755
+6107,Bengkayang,Kalimantan Barat,Kabupaten,0,72.271116718994
+6108,Landak,Kalimantan Barat,Kabupaten,0,70.229551747474
+6109,Sekadau,Kalimantan Barat,Kabupaten,0,68.71266707305
+6110,Melawi,Kalimantan Barat,Kabupaten,1,58.741671750684
+6111,Kayong Utara,Kalimantan Barat,Kabupaten,0,72.987870813141
+6112,Kubu Raya,Kalimantan Barat,Kabupaten,1,61.27578322829
+6171,Kota Pontianak,Kalimantan Barat,Kota,0,69.768327148652
+6172,Kota Singkawang,Kalimantan Barat,Kota,0,71.758976009854
+6201,Kotawaringin Barat,Kalimantan Tengah,Kabupaten,0,78.365458036953
+6202,Kotawaringin Timur,Kalimantan Tengah,Kabupaten,0,72.137469902011
+6203,Kapuas,Kalimantan Tengah,Kabupaten,0,73.677856537394
+6204,Barito Selatan,Kalimantan Tengah,Kabupaten,0,71.798471049337
+6205,Barito Utara,Kalimantan Tengah,Kabupaten,0,70.059503231231
+6206,Katingan,Kalimantan Tengah,Kabupaten,0,80.660271190136
+6207,Seruyan,Kalimantan Tengah,Kabupaten,0,66.47305671549
+6208,Sukamara,Kalimantan Tengah,Kabupaten,0,68.903098109945
+6209,Lamandau,Kalimantan Tengah,Kabupaten,0,72.78524730325
+6210,Gunung Mas,Kalimantan Tengah,Kabupaten,0,70.231411166442
+6211,Pulang Pisau,Kalimantan Tengah,Kabupaten,0,72.521456517156
+6212,Murung Raya,Kalimantan Tengah,Kabupaten,0,64.910410633663
+6213,Barito Timur,Kalimantan Tengah,Kabupaten,0,73.957141874456
+6271,Kota Palangkaraya,Kalimantan Tengah,Kota,0,70.557746301771
+6301,Tanah Laut,Kalimantan Selatan,Kabupaten,0,73.083761189528
+6302,Kotabaru,Kalimantan Selatan,Kabupaten,0,82.219642788669
+6303,Banjar,Kalimantan Selatan,Kabupaten,0,73.822432949647
+6304,Barito Kuala,Kalimantan Selatan,Kabupaten,0,81.493042530539
+6305,Tapin,Kalimantan Selatan,Kabupaten,0,82.389825440689
+6306,Hulu Sungai Selatan,Kalimantan Selatan,Kabupaten,0,85.626265814845
+6307,Hulu Sungai Tengah,Kalimantan Selatan,Kabupaten,0,74.538845277235
+6308,Hulu Sungai Utara,Kalimantan Selatan,Kabupaten,0,69.358449785375
+6309,Tabalong,Kalimantan Selatan,Kabupaten,0,81.95197167952
+6310,Tanah Bumbu,Kalimantan Selatan,Kabupaten,0,78.297508253919
+6311,Balangan,Kalimantan Selatan,Kabupaten,0,75.339555638603
+6371,Kota Banjarmasin,Kalimantan Selatan,Kota,0,77.933284190569
+6372,Kota Banjarbaru,Kalimantan Selatan,Kota,0,76.617509607793
+6401,Paser,Kalimantan Timur,Kabupaten,0,80.941426351274
+6402,Kutai Kartanegara,Kalimantan Timur,Kabupaten,0,80.814388326675
+6403,Berau,Kalimantan Timur,Kabupaten,0,81.574037458522
+6407,Kutai Barat,Kalimantan Timur,Kabupaten,0,69.124044971216
+6408,Kutai Timur,Kalimantan Timur,Kabupaten,0,80.381651847114
+6409,Penajam Paser Utara,Kalimantan Timur,Kabupaten,0,75.401690964075
+6411,Mahakam Ulu,Kalimantan Timur,Kabupaten,0,60.595791097172
+6471,Kota Balikpapan,Kalimantan Timur,Kota,0,78.403652628665
+6472,Kota Samarinda,Kalimantan Timur,Kota,0,73.064994711745
+6474,Kota Bontang,Kalimantan Timur,Kota,0,77.664486952382
+6501,Bulungan,Kalimantan Utara,Kabupaten,0,73.66605076695
+6502,Malinau,Kalimantan Utara,Kabupaten,0,66.198808320189
+6503,Nunukan,Kalimantan Utara,Kabupaten,0,69.266662264861
+6504,Tana Tidung,Kalimantan Utara,Kabupaten,0,65.749310471401
+6571,Kota Tarakan,Kalimantan Utara,Kota,0,74.620912519462
+7101,Bolaang Mongondow,Sulawesi Utara,Kabupaten,0,65.268280645233
+7102,Minahasa,Sulawesi Utara,Kabupaten,0,76.909657628121
+7103,Kepulauan Sangihe,Sulawesi Utara,Kabupaten,0,65.129811110913
+7104,Kepulauan Talaud,Sulawesi Utara,Kabupaten,0,70.113147226219
+7105,Minahasa Selatan,Sulawesi Utara,Kabupaten,0,69.067401026741
+7106,Minahasa Utara,Sulawesi Utara,Kabupaten,0,81.582519999158
+7107,Minahasa Tenggara,Sulawesi Utara,Kabupaten,0,72.56971746662
+7108,Bolaang Mongondow Utara,Sulawesi Utara,Kabupaten,0,75.55416385961
+7109,Kep. Siau Tagulandang Biaro,Sulawesi Utara,Kabupaten,0,57.815343959242
+7110,Bolaang Mongondow Timur,Sulawesi Utara,Kabupaten,0,68.972234720706
+7111,Bolaang Mongondow Selatan,Sulawesi Utara,Kabupaten,0,71.356417414938
+7171,Kota Manado,Sulawesi Utara,Kota,0,75.18735612885
+7172,Kota Bitung,Sulawesi Utara,Kota,0,73.261788124276
+7173,Kota Tomohon,Sulawesi Utara,Kota,0,86.582456257254
+7174,Kota Kotamobagu,Sulawesi Utara,Kota,0,71.839941755569
+7201,Banggai,Sulawesi Tengah,Kabupaten,0,69.895308581045
+7202,Poso,Sulawesi Tengah,Kabupaten,0,68.544773061787
+7203,Donggala,Sulawesi Tengah,Kabupaten,0,66.554480101819
+7204,Toli Toli,Sulawesi Tengah,Kabupaten,1,63.99480829125
+7205,Buol,Sulawesi Tengah,Kabupaten,1,66.35660656173
+7206,Morowali,Sulawesi Tengah,Kabupaten,0,70.578389564987
+7207,Banggai Kepulauan,Sulawesi Tengah,Kabupaten,0,72.142138214901
+7208,Parigi Moutong,Sulawesi Tengah,Kabupaten,1,63.868103595639
+7209,Tojo Una Una,Sulawesi Tengah,Kabupaten,1,63.59283765121
+7210,Sigi,Sulawesi Tengah,Kabupaten,0,65.81432212195
+7211,Banggai Laut,Sulawesi Tengah,Kabupaten,0,59.017134747036
+7212,Morowali Utara,Sulawesi Tengah,Kabupaten,0,66.556495800468
+7271,Kota Palu,Sulawesi Tengah,Kota,0,69.420611235339
+7301,Kepulauan Selayar,Sulawesi Selatan,Kabupaten,0,65.437258651782
+7302,Bulukumba,Sulawesi Selatan,Kabupaten,0,79.90884485723
+7303,Bantaeng,Sulawesi Selatan,Kabupaten,0,74.470196674518
+7304,Jeneponto,Sulawesi Selatan,Kabupaten,0,74.559694484959
+7305,Takalar,Sulawesi Selatan,Kabupaten,0,71.922938742504
+7306,Gowa,Sulawesi Selatan,Kabupaten,0,71.973124293092
+7307,Sinjai,Sulawesi Selatan,Kabupaten,0,75.408070672025
+7308,Bone,Sulawesi Selatan,Kabupaten,0,66.992335144058
+7309,Maros,Sulawesi Selatan,Kabupaten,0,72.555398050019
+7310,Pangkajene Dan Kepulauan,Sulawesi Selatan,Kabupaten,0,77.214824154493
+7311,Barru,Sulawesi Selatan,Kabupaten,0,71.5464908895
+7312,Soppeng,Sulawesi Selatan,Kabupaten,0,70.93236506956
+7313,Wajo,Sulawesi Selatan,Kabupaten,0,73.380600799758
+7314,Sidenreng Rappang,Sulawesi Selatan,Kabupaten,0,71.135183778001
+7315,Pinrang,Sulawesi Selatan,Kabupaten,0,71.737021371031
+7316,Enrekang,Sulawesi Selatan,Kabupaten,0,70.301114565262
+7317,Luwu,Sulawesi Selatan,Kabupaten,0,68.531381405945
+7318,Tana Toraja,Sulawesi Selatan,Kabupaten,0,63.920043484504
+7322,Luwu Utara,Sulawesi Selatan,Kabupaten,0,77.579598537621
+7324,Luwu Timur,Sulawesi Selatan,Kabupaten,0,71.339143580333
+7326,Toraja Utara,Sulawesi Selatan,Kabupaten,0,64.71134936065
+7371,Kota Makassar,Sulawesi Selatan,Kota,0,72.58001197472
+7372,Kota Parepare,Sulawesi Selatan,Kota,0,75.701678660271
+7373,Kota Palopo,Sulawesi Selatan,Kota,0,72.537820110683
+7401,Kolaka,Sulawesi Tenggara,Kabupaten,0,73.948019191478
+7402,Konawe,Sulawesi Tenggara,Kabupaten,0,68.354400230039
+7403,Muna,Sulawesi Tenggara,Kabupaten,1,55.74631384671
+7404,Buton,Sulawesi Tenggara,Kabupaten,1,65.073437236435
+7405,Konawe Selatan,Sulawesi Tenggara,Kabupaten,0,67.060495533964
+7406,Bombana,Sulawesi Tenggara,Kabupaten,0,67.083380281102
+7407,Wakatobi,Sulawesi Tenggara,Kabupaten,0,61.302850743858
+7408,Kolaka Utara,Sulawesi Tenggara,Kabupaten,0,63.061813615447
+7409,Konawe Utara,Sulawesi Tenggara,Kabupaten,0,65.454084837064
+7410,Buton Utara,Sulawesi Tenggara,Kabupaten,1,62.921035232586
+7411,Kolaka Timur,Sulawesi Tenggara,Kabupaten,0,73.874320700405
+7412,Konawe Kepulauan,Sulawesi Tenggara,Kabupaten,1,53.456125483876
+7413,Muna Barat,Sulawesi Tenggara,Kabupaten,1,58.3984660604
+7414,Buton Tengah,Sulawesi Tenggara,Kabupaten,1,58.397565135073
+7415,Buton Selatan,Sulawesi Tenggara,Kabupaten,1,60.151728726921
+7471,Kota Kendari,Sulawesi Tenggara,Kota,0,69.461405165705
+7472,Kota Bau Bau,Sulawesi Tenggara,Kota,0,66.773408728431
+7501,Gorontalo,Gorontalo,Kabupaten,0,66.883132218285
+7502,Boalemo,Gorontalo,Kabupaten,0,71.697481567776
+7503,Bone Bolango,Gorontalo,Kabupaten,0,66.627273715775
+7504,Pohuwato,Gorontalo,Kabupaten,1,68.806293419332
+7505,Gorontalo Utara,Gorontalo,Kabupaten,0,67.419708330329
+7571,Kota Gorontalo,Gorontalo,Kota,0,68.094379617991
+7601,Pasangkayu,Sulawesi Barat,Kabupaten,0,59.387705287539
+7602,Mamuju,Sulawesi Barat,Kabupaten,0,70.959994388346
+7603,Mamasa,Sulawesi Barat,Kabupaten,1,56.54217986091
+7604,Polewali Mandar,Sulawesi Barat,Kabupaten,0,69.163328304296
+7605,Majene,Sulawesi Barat,Kabupaten,0,64.564074258242
+7606,Mamuju Tengah,Sulawesi Barat,Kabupaten,1,64.039001125811
+8101,Maluku Tengah,Maluku,Kabupaten,1,63.352707982266
+8102,Maluku Tenggara,Maluku,Kabupaten,1,45.288729263278
+8103,Kepulauan Tanimbar,Maluku,Kabupaten,1,45.136620077436
+8104,Buru,Maluku,Kabupaten,1,63.448053655156
+8105,Seram Bagian Timur,Maluku,Kabupaten,1,60.922869416406
+8106,Seram Bagian Barat,Maluku,Kabupaten,1,59.413035828899
+8107,Kepulauan Aru,Maluku,Kabupaten,1,48.332878196303
+8108,Maluku Barat Daya,Maluku,Kabupaten,1,56.031209671163
+8109,Buru Selatan,Maluku,Kabupaten,1,48.21434963901
+8171,Kota Ambon,Maluku,Kota,0,60.554137963884
+8172,Kota Tual,Maluku,Kota,1,49.71747375941
+8201,Halmahera Barat,Maluku Utara,Kabupaten,1,56.088802602472
+8202,Halmahera Tengah,Maluku Utara,Kabupaten,1,55.297355657132
+8203,Halmahera Utara,Maluku Utara,Kabupaten,1,59.39534480221
+8204,Halmahera Selatan,Maluku Utara,Kabupaten,1,53.734643288842
+8205,Kepulauan Sula,Maluku Utara,Kabupaten,1,46.548227059974
+8206,Halmahera Timur,Maluku Utara,Kabupaten,1,59.940302922889
+8207,Pulau Morotai,Maluku Utara,Kabupaten,0,66.233128504069
+8208,Pulau Taliabu,Maluku Utara,Kabupaten,1,51.921619240719
+8271,Kota Ternate,Maluku Utara,Kota,0,61.752498932166
+8272,Kota Tidore Kepulauan,Maluku Utara,Kota,0,60.408053828354
+9103,Jayapura,Papua,Kabupaten,0,64.87001777067
+9105,Kepulauan Yapen,Papua,Kabupaten,1,49.34825198607
+9106,Biak Numfor,Papua,Kabupaten,1,44.818865713259
+9110,Sarmi,Papua,Kabupaten,1,57.279148295736
+9111,Keerom,Papua,Kabupaten,1,46.21629209618
+9115,Waropen,Papua,Kabupaten,1,48.75863683799
+9119,Supiori,Papua,Kabupaten,1,48.505233179404
+9120,Mamberamo Raya,Papua,Kabupaten,1,44.959524925319
+9171,Kota Jayapura,Papua,Kota,0,64.912749551532
+9202,Manokwari,Papua Barat,Kabupaten,1,65.987546892933
+9203,Fak Fak,Papua Barat,Kabupaten,1,50.516266466625
+9206,Teluk Bintuni,Papua Barat,Kabupaten,1,52.876305200627
+9207,Teluk Wondama,Papua Barat,Kabupaten,1,44.617166548288
+9208,Kaimana,Papua Barat,Kabupaten,1,63.428093825684
+9211,Manokwari Selatan,Papua Barat,Kabupaten,1,60.377863273927
+9212,Pegunungan Arfak,Papua Barat,Kabupaten,1,35.026006218743
+9301,Merauke,Papua Selatan,Kabupaten,0,65.081697444554
+9302,Boven Digoel,Papua Selatan,Kabupaten,1,43.436592934475
+9303,Mappi,Papua Selatan,Kabupaten,1,37.155724494244
+9304,Asmat,Papua Selatan,Kabupaten,1,44.165763023724
+9401,Nabire,Papua Tengah,Kabupaten,1,61.431586746111
+9402,Puncak Jaya,Papua Tengah,Kabupaten,1,34.009900371771
+9403,Paniai,Papua Tengah,Kabupaten,1,33.245361426734
+9404,Mimika,Papua Tengah,Kabupaten,1,65.899458395243
+9405,Puncak,Papua Tengah,Kabupaten,1,32.46197401677
+9406,Dogiyai,Papua Tengah,Kabupaten,1,36.308194148051
+9407,Intan Jaya,Papua Tengah,Kabupaten,1,31.075575253126
+9408,Deiyai,Papua Tengah,Kabupaten,1,31.940318459954
+9501,Jayawijaya,Papua Pegunungan,Kabupaten,1,38.260064064052
+9502,Pegunungan Bintang,Papua Pegunungan,Kabupaten,1,34.128742765263
+9503,Yahukimo,Papua Pegunungan,Kabupaten,1,30.95277958691
+9504,Tolikara,Papua Pegunungan,Kabupaten,1,30.052229394089
+9505,Mamberamo Tengah,Papua Pegunungan,Kabupaten,1,35.485199665624
+9506,Yalimo,Papua Pegunungan,Kabupaten,1,44.882573026469
+9507,Lanny Jaya,Papua Pegunungan,Kabupaten,1,38.162794747339
+9508,Nduga,Papua Pegunungan,Kabupaten,1,30.480885820171
+9601,Sorong,Papua Barat Daya,Kabupaten,1,53.213650685412
+9602,Sorong Selatan,Papua Barat Daya,Kabupaten,1,46.323416192178
+9603,Raja Ampat,Papua Barat Daya,Kabupaten,1,56.839837735659
+9604,Tambrauw,Papua Barat Daya,Kabupaten,1,44.096464620303
+9605,Maybrat,Papua Barat Daya,Kabupaten,1,42.788446099703
+9671,Kota Sorong,Papua Barat Daya,Kota,0,58.972137272743

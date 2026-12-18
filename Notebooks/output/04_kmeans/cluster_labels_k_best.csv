@@ -1,0 +1,515 @@
+﻿kode_bps,nama,provinsi,tipe,cluster,ikp,KELOMPOK IKP,PERINGKAT KAB/KOTA,Status Kerentanan
+1101,Aceh Selatan,Aceh,Kabupaten,0,77.25,5,109,Tahan
+1102,Aceh Tenggara,Aceh,Kabupaten,0,69.16,4,329,Agak Tahan
+1103,Aceh Timur,Aceh,Kabupaten,0,65.17,4,395,Agak Tahan
+1104,Aceh Tengah,Aceh,Kabupaten,0,74.61,5,187,Tahan
+1105,Aceh Barat,Aceh,Kabupaten,0,73.88,5,205,Tahan
+1106,Aceh Besar,Aceh,Kabupaten,0,73.55,5,214,Tahan
+1107,Pidie,Aceh,Kabupaten,1,63.35,4,417,Agak Tahan
+1108,Aceh Utara,Aceh,Kabupaten,1,65.07,4,396,Agak Tahan
+1109,Simeulue,Aceh,Kabupaten,1,62.12,4,425,Agak Tahan
+1110,Aceh Singkil,Aceh,Kabupaten,0,56.42,3,460,Agak Rentan
+1111,Bireuen,Aceh,Kabupaten,0,76.22,5,137,Tahan
+1112,Aceh Barat Daya,Aceh,Kabupaten,0,68.91,4,336,Agak Tahan
+1113,Gayo Lues,Aceh,Kabupaten,0,72.05,5,257,Tahan
+1114,Aceh Jaya,Aceh,Kabupaten,0,81.09,6,43,Sangat Tahan
+1115,Nagan Raya,Aceh,Kabupaten,0,74.36,5,195,Tahan
+1116,Aceh Tamiang,Aceh,Kabupaten,0,78.2,6,89,Sangat Tahan
+1117,Bener Meriah,Aceh,Kabupaten,0,69.88,5,307,Tahan
+1118,Pidie Jaya,Aceh,Kabupaten,0,65.84,4,389,Agak Tahan
+1171,Kota Banda Aceh,Aceh,Kota,0,76.1,5,147,Tahan
+1172,Kota Sabang,Aceh,Kota,0,64.68,4,403,Agak Tahan
+1173,Kota Lhokseumawe,Aceh,Kota,0,68.46,4,352,Agak Tahan
+1174,Kota Langsa,Aceh,Kota,0,69.11,4,331,Agak Tahan
+1175,Kota Subulussalam,Aceh,Kota,1,54.61,3,472,Agak Rentan
+1201,Tapanuli Tengah,Sumatera Utara,Kabupaten,0,66.42,4,380,Agak Tahan
+1202,Tapanuli Utara,Sumatera Utara,Kabupaten,0,74.5,5,191,Tahan
+1203,Tapanuli Selatan,Sumatera Utara,Kabupaten,0,68.89,4,338,Agak Tahan
+1204,Nias,Sumatera Utara,Kabupaten,0,63.79,4,410,Agak Tahan
+1205,Langkat,Sumatera Utara,Kabupaten,0,71.06,5,285,Tahan
+1206,Karo,Sumatera Utara,Kabupaten,0,82.09,6,34,Sangat Tahan
+1207,Deli Serdang,Sumatera Utara,Kabupaten,0,76.91,5,120,Tahan
+1208,Simalungun,Sumatera Utara,Kabupaten,0,70.26,5,301,Tahan
+1209,Asahan,Sumatera Utara,Kabupaten,0,70.66,5,295,Tahan
+1210,Labuhanbatu,Sumatera Utara,Kabupaten,0,71.23,5,279,Tahan
+1211,Dairi,Sumatera Utara,Kabupaten,0,71.26,5,277,Tahan
+1212,Toba,Sumatera Utara,Kabupaten,0,77.33,5,107,Tahan
+1213,Mandailing Natal,Sumatera Utara,Kabupaten,0,68.59,4,345,Agak Tahan
+1214,Nias Selatan,Sumatera Utara,Kabupaten,1,61.68,4,432,Agak Tahan
+1215,Pakpak Bharat,Sumatera Utara,Kabupaten,0,70.36,5,299,Tahan
+1216,Humbang Hasundutan,Sumatera Utara,Kabupaten,0,79.04,6,69,Sangat Tahan
+1217,Samosir,Sumatera Utara,Kabupaten,0,76.32,5,135,Tahan
+1218,Serdang Bedagai,Sumatera Utara,Kabupaten,0,72.35,5,244,Tahan
+1219,Batu Bara,Sumatera Utara,Kabupaten,0,69.31,4,326,Agak Tahan
+1220,Padang Lawas Utara,Sumatera Utara,Kabupaten,0,68.99,4,334,Agak Tahan
+1221,Padang Lawas,Sumatera Utara,Kabupaten,0,68.9,4,337,Agak Tahan
+1222,Labuhanbatu Selatan,Sumatera Utara,Kabupaten,0,66.98,4,371,Agak Tahan
+1223,Labuhanbatu Utara,Sumatera Utara,Kabupaten,0,76.73,5,126,Tahan
+1224,Nias Utara,Sumatera Utara,Kabupaten,1,61.04,3,436,Agak Rentan
+1225,Nias Barat,Sumatera Utara,Kabupaten,1,54.61,3,471,Agak Rentan
+1271,Kota Medan,Sumatera Utara,Kota,0,69.85,5,309,Tahan
+1272,Kota Pematangsiantar,Sumatera Utara,Kota,0,72.26,5,247,Tahan
+1273,Kota Sibolga,Sumatera Utara,Kota,0,66.58,4,377,Agak Tahan
+1274,Kota Tanjung Balai,Sumatera Utara,Kota,0,66.77,4,374,Agak Tahan
+1275,Kota Binjai,Sumatera Utara,Kota,0,73.25,5,221,Tahan
+1276,Kota Tebing Tinggi,Sumatera Utara,Kota,0,76.21,5,138,Tahan
+1277,Kota Padang Sidempuan,Sumatera Utara,Kota,0,75.28,5,168,Tahan
+1278,Kota Gunungsitoli,Sumatera Utara,Kota,0,63.69,4,412,Agak Tahan
+1301,Pesisir Selatan,Sumatera Barat,Kabupaten,0,79.2,6,64,Sangat Tahan
+1302,Solok,Sumatera Barat,Kabupaten,0,72.7,5,240,Tahan
+1303,Sijunjung,Sumatera Barat,Kabupaten,0,76.02,5,152,Tahan
+1304,Tanah Datar,Sumatera Barat,Kabupaten,0,78.12,6,92,Sangat Tahan
+1305,Padang Pariaman,Sumatera Barat,Kabupaten,0,69.14,4,330,Agak Tahan
+1306,Agam,Sumatera Barat,Kabupaten,0,71.6,5,266,Tahan
+1307,Lima Puluh Kota,Sumatera Barat,Kabupaten,0,82.37,6,27,Sangat Tahan
+1308,Pasaman,Sumatera Barat,Kabupaten,0,79.65,6,56,Sangat Tahan
+1309,Kepulauan Mentawai,Sumatera Barat,Kabupaten,0,67.36,4,365,Agak Tahan
+1310,Dharmasraya,Sumatera Barat,Kabupaten,0,78.67,6,80,Sangat Tahan
+1311,Solok Selatan,Sumatera Barat,Kabupaten,0,78.91,6,72,Sangat Tahan
+1312,Pasaman Barat,Sumatera Barat,Kabupaten,0,78.67,6,79,Sangat Tahan
+1371,Kota Padang,Sumatera Barat,Kota,0,82.57,6,26,Sangat Tahan
+1372,Kota Solok,Sumatera Barat,Kota,0,85.92,6,5,Sangat Tahan
+1373,Kota Sawahlunto,Sumatera Barat,Kota,0,78.81,6,75,Sangat Tahan
+1374,Kota Padang Panjang,Sumatera Barat,Kota,0,81.46,6,40,Sangat Tahan
+1375,Kota Bukittinggi,Sumatera Barat,Kota,0,74.1,5,203,Tahan
+1376,Kota Payakumbuh,Sumatera Barat,Kota,0,86.74,6,2,Sangat Tahan
+1377,Kota Pariaman,Sumatera Barat,Kota,0,78.4,6,86,Sangat Tahan
+1401,Kampar,Riau,Kabupaten,0,72.24,5,248,Tahan
+1402,Indragiri Hulu,Riau,Kabupaten,0,66.95,4,372,Agak Tahan
+1403,Bengkalis,Riau,Kabupaten,0,79.83,6,53,Sangat Tahan
+1404,Indragiri Hilir,Riau,Kabupaten,0,65.81,4,390,Agak Tahan
+1405,Pelalawan,Riau,Kabupaten,0,74.29,5,198,Tahan
+1406,Rokan Hulu,Riau,Kabupaten,0,66.2,4,385,Agak Tahan
+1407,Rokan Hilir,Riau,Kabupaten,0,67.14,4,367,Agak Tahan
+1408,Siak,Riau,Kabupaten,0,75.41,5,164,Tahan
+1409,Kuantan Singingi,Riau,Kabupaten,0,72.84,5,236,Tahan
+1410,Kepulauan Meranti,Riau,Kabupaten,1,61.91,4,428,Agak Tahan
+1471,Kota Pekanbaru,Riau,Kota,0,69.77,5,312,Tahan
+1472,Kota Dumai,Riau,Kota,0,70.17,5,304,Tahan
+1501,Kerinci,Jambi,Kabupaten,0,69.9,5,306,Tahan
+1502,Merangin,Jambi,Kabupaten,0,74.69,5,185,Tahan
+1503,Sarolangun,Jambi,Kabupaten,0,75.12,5,173,Tahan
+1504,Batanghari,Jambi,Kabupaten,0,76.96,5,117,Tahan
+1505,Muaro Jambi,Jambi,Kabupaten,0,79.3,6,62,Sangat Tahan
+1506,Tanjung Jabung Barat,Jambi,Kabupaten,0,75.04,5,176,Tahan
+1507,Tanjung Jabung Timur,Jambi,Kabupaten,0,78.71,6,77,Sangat Tahan
+1508,Bungo,Jambi,Kabupaten,0,78.52,6,84,Sangat Tahan
+1509,Tebo,Jambi,Kabupaten,0,72.09,5,253,Tahan
+1571,Kota Jambi,Jambi,Kota,0,76.94,5,119,Tahan
+1572,Kota Sungai Penuh,Jambi,Kota,0,83.19,6,22,Sangat Tahan
+1601,Ogan Komering Ulu,Sumatera Selatan,Kabupaten,0,73.24,5,223,Tahan
+1602,Ogan Komering Ilir,Sumatera Selatan,Kabupaten,0,80.38,6,47,Sangat Tahan
+1603,Muara Enim,Sumatera Selatan,Kabupaten,0,82.78,6,24,Sangat Tahan
+1604,Lahat,Sumatera Selatan,Kabupaten,0,76.16,5,142,Tahan
+1605,Musi Rawas,Sumatera Selatan,Kabupaten,0,82.33,6,28,Sangat Tahan
+1606,Musi Banyuasin,Sumatera Selatan,Kabupaten,0,78.75,6,76,Sangat Tahan
+1607,Banyuasin,Sumatera Selatan,Kabupaten,0,83.95,6,14,Sangat Tahan
+1608,Ogan Komering Ulu Timur,Sumatera Selatan,Kabupaten,0,81.76,6,38,Sangat Tahan
+1609,Ogan Komering Ulu Selatan,Sumatera Selatan,Kabupaten,0,76.19,5,139,Tahan
+1610,Ogan Ilir,Sumatera Selatan,Kabupaten,0,73.27,5,220,Tahan
+1611,Empat Lawang,Sumatera Selatan,Kabupaten,0,72.08,5,254,Tahan
+1612,Penukal Abab Lematang Ilir,Sumatera Selatan,Kabupaten,0,80.03,6,51,Sangat Tahan
+1613,Musi Rawas Utara,Sumatera Selatan,Kabupaten,0,72.92,5,233,Tahan
+1671,Kota Palembang,Sumatera Selatan,Kota,0,80.56,6,45,Sangat Tahan
+1672,Kota Pagar Alam,Sumatera Selatan,Kota,0,83.59,6,19,Sangat Tahan
+1673,Kota Lubuk Linggau,Sumatera Selatan,Kota,0,79.26,6,63,Sangat Tahan
+1674,Kota Prabumulih,Sumatera Selatan,Kota,0,73.57,5,213,Tahan
+1701,Bengkulu Selatan,Bengkulu,Kabupaten,0,74.73,5,184,Tahan
+1702,Rejang Lebong,Bengkulu,Kabupaten,0,71.35,5,275,Tahan
+1703,Bengkulu Utara,Bengkulu,Kabupaten,0,66.94,4,373,Agak Tahan
+1704,Kaur,Bengkulu,Kabupaten,0,65.97,4,387,Agak Tahan
+1705,Seluma,Bengkulu,Kabupaten,0,71.98,5,259,Tahan
+1706,Muko Muko,Bengkulu,Kabupaten,0,76.1,5,146,Tahan
+1707,Lebong,Bengkulu,Kabupaten,0,74.8,5,181,Tahan
+1708,Kepahiang,Bengkulu,Kabupaten,0,69.71,5,318,Tahan
+1709,Bengkulu Tengah,Bengkulu,Kabupaten,0,72.85,5,235,Tahan
+1771,Kota Bengkulu,Bengkulu,Kota,0,63.79,4,409,Agak Tahan
+1801,Lampung Selatan,Lampung,Kabupaten,0,82.23,6,30,Sangat Tahan
+1802,Lampung Tengah,Lampung,Kabupaten,0,72.1,5,252,Tahan
+1803,Lampung Utara,Lampung,Kabupaten,0,68.21,4,356,Agak Tahan
+1804,Lampung Barat,Lampung,Kabupaten,0,77.15,5,111,Tahan
+1805,Tulang Bawang,Lampung,Kabupaten,0,73.46,5,217,Tahan
+1806,Tanggamus,Lampung,Kabupaten,0,67.77,4,361,Agak Tahan
+1807,Lampung Timur,Lampung,Kabupaten,0,66.39,4,381,Agak Tahan
+1808,Way Kanan,Lampung,Kabupaten,0,78.82,6,74,Sangat Tahan
+1809,Pesawaran,Lampung,Kabupaten,0,72.62,5,241,Tahan
+1810,Pringsewu,Lampung,Kabupaten,0,76.06,5,148,Tahan
+1811,Mesuji,Lampung,Kabupaten,0,79.38,6,60,Sangat Tahan
+1812,Tulang Bawang Barat,Lampung,Kabupaten,0,68.33,4,353,Agak Tahan
+1813,Pesisir Barat,Lampung,Kabupaten,0,74.41,5,194,Tahan
+1871,Kota Bandar Lampung,Lampung,Kota,0,71.44,5,272,Tahan
+1872,Kota Metro,Lampung,Kota,0,83.67,6,18,Sangat Tahan
+1901,Bangka,Kepulauan Bangka Belitung,Kabupaten,0,83.91,6,15,Sangat Tahan
+1902,Belitung,Kepulauan Bangka Belitung,Kabupaten,0,75.33,5,167,Tahan
+1903,Bangka Selatan,Kepulauan Bangka Belitung,Kabupaten,0,75.74,5,156,Tahan
+1904,Bangka Tengah,Kepulauan Bangka Belitung,Kabupaten,0,75.62,5,159,Tahan
+1905,Bangka Barat,Kepulauan Bangka Belitung,Kabupaten,0,76.94,5,118,Tahan
+1906,Belitung Timur,Kepulauan Bangka Belitung,Kabupaten,0,76.11,5,145,Tahan
+1971,Kota Pangkal Pinang,Kepulauan Bangka Belitung,Kota,0,79.07,6,68,Sangat Tahan
+2101,Bintan,Kepulauan Riau,Kabupaten,0,73.15,5,228,Tahan
+2102,Karimun,Kepulauan Riau,Kabupaten,0,63.34,4,418,Agak Tahan
+2103,Natuna,Kepulauan Riau,Kabupaten,0,71.52,5,267,Tahan
+2104,Lingga,Kepulauan Riau,Kabupaten,0,68.03,4,359,Agak Tahan
+2105,Kepulauan Anambas,Kepulauan Riau,Kabupaten,0,66.33,4,383,Agak Tahan
+2171,Kota Batam,Kepulauan Riau,Kota,0,74.55,5,189,Tahan
+2172,Kota Tanjung Pinang,Kepulauan Riau,Kota,0,69.76,5,314,Tahan
+3101,Adm. Kep. Seribu,DKI Jakarta,Kabupaten,0,63.73,4,411,Agak Tahan
+3171,Kota Adm. Jakarta Pusat,DKI Jakarta,Kota,0,70.74,5,292,Tahan
+3172,Kota Adm. Jakarta Utara,DKI Jakarta,Kota,0,68.09,4,358,Agak Tahan
+3173,Kota Adm. Jakarta Barat,DKI Jakarta,Kota,0,71.25,5,278,Tahan
+3174,Kota Adm. Jakarta Selatan,DKI Jakarta,Kota,0,73.06,5,231,Tahan
+3175,Kota Adm. Jakarta Timur,DKI Jakarta,Kota,0,72.97,5,232,Tahan
+3201,Bogor,Jawa Barat,Kabupaten,0,76.36,5,133,Tahan
+3202,Sukabumi,Jawa Barat,Kabupaten,0,78.68,6,78,Sangat Tahan
+3203,Cianjur,Jawa Barat,Kabupaten,0,78.58,6,81,Sangat Tahan
+3204,Bandung,Jawa Barat,Kabupaten,0,76.64,5,127,Tahan
+3205,Garut,Jawa Barat,Kabupaten,0,79.1,6,66,Sangat Tahan
+3206,Tasikmalaya,Jawa Barat,Kabupaten,0,71.14,5,282,Tahan
+3207,Ciamis,Jawa Barat,Kabupaten,0,71.67,5,265,Tahan
+3208,Kuningan,Jawa Barat,Kabupaten,0,67.98,4,360,Agak Tahan
+3209,Cirebon,Jawa Barat,Kabupaten,0,73.17,5,226,Tahan
+3210,Majalengka,Jawa Barat,Kabupaten,0,71.8,5,261,Tahan
+3211,Sumedang,Jawa Barat,Kabupaten,0,79.18,6,65,Sangat Tahan
+3212,Indramayu,Jawa Barat,Kabupaten,0,76.19,5,141,Tahan
+3213,Subang,Jawa Barat,Kabupaten,0,74.51,5,190,Tahan
+3214,Purwakarta,Jawa Barat,Kabupaten,0,74.44,5,192,Tahan
+3215,Karawang,Jawa Barat,Kabupaten,0,76.74,5,125,Tahan
+3216,Bekasi,Jawa Barat,Kabupaten,0,77.14,5,112,Tahan
+3217,Bandung Barat,Jawa Barat,Kabupaten,0,69.5,4,323,Agak Tahan
+3218,Pangandaran,Jawa Barat,Kabupaten,0,78.58,6,82,Sangat Tahan
+3271,Kota Bogor,Jawa Barat,Kota,0,62.68,4,423,Agak Tahan
+3272,Kota Sukabumi,Jawa Barat,Kota,0,78.91,6,73,Sangat Tahan
+3273,Kota Bandung,Jawa Barat,Kota,0,74.43,5,193,Tahan
+3274,Kota Cirebon,Jawa Barat,Kota,0,65.79,4,391,Agak Tahan
+3275,Kota Bekasi,Jawa Barat,Kota,0,73.07,5,230,Tahan
+3276,Kota Depok,Jawa Barat,Kota,0,70.63,5,297,Tahan
+3277,Kota Cimahi,Jawa Barat,Kota,0,74.62,5,186,Tahan
+3278,Kota Tasikmalaya,Jawa Barat,Kota,0,78.1,6,93,Sangat Tahan
+3279,Kota Banjar,Jawa Barat,Kota,0,84.03,6,13,Sangat Tahan
+3301,Cilacap,Jawa Tengah,Kabupaten,0,68.55,4,347,Agak Tahan
+3302,Banyumas,Jawa Tengah,Kabupaten,0,70.86,5,288,Tahan
+3303,Purbalingga,Jawa Tengah,Kabupaten,0,75.19,5,170,Tahan
+3304,Banjarnegara,Jawa Tengah,Kabupaten,0,71.28,5,276,Tahan
+3305,Kebumen,Jawa Tengah,Kabupaten,0,72.06,5,256,Tahan
+3306,Purworejo,Jawa Tengah,Kabupaten,0,70.24,5,302,Tahan
+3307,Wonosobo,Jawa Tengah,Kabupaten,0,69.43,4,324,Agak Tahan
+3308,Magelang,Jawa Tengah,Kabupaten,0,73.41,5,218,Tahan
+3309,Boyolali,Jawa Tengah,Kabupaten,0,70.67,5,294,Tahan
+3310,Klaten,Jawa Tengah,Kabupaten,0,71.98,5,258,Tahan
+3311,Sukoharjo,Jawa Tengah,Kabupaten,0,74.12,5,202,Tahan
+3312,Wonogiri,Jawa Tengah,Kabupaten,0,76.02,5,151,Tahan
+3313,Karanganyar,Jawa Tengah,Kabupaten,0,75.45,5,161,Tahan
+3314,Sragen,Jawa Tengah,Kabupaten,0,75.36,5,165,Tahan
+3315,Grobogan,Jawa Tengah,Kabupaten,0,75.42,5,163,Tahan
+3316,Blora,Jawa Tengah,Kabupaten,0,73.79,5,209,Tahan
+3317,Rembang,Jawa Tengah,Kabupaten,0,75.47,5,160,Tahan
+3318,Pati,Jawa Tengah,Kabupaten,0,79.67,6,55,Sangat Tahan
+3319,Kudus,Jawa Tengah,Kabupaten,0,73.8,5,208,Tahan
+3320,Jepara,Jawa Tengah,Kabupaten,0,81.56,6,39,Sangat Tahan
+3321,Demak,Jawa Tengah,Kabupaten,0,76.42,5,131,Tahan
+3322,Semarang,Jawa Tengah,Kabupaten,0,74.26,5,200,Tahan
+3323,Temanggung,Jawa Tengah,Kabupaten,0,68.5,4,351,Agak Tahan
+3324,Kendal,Jawa Tengah,Kabupaten,0,77.26,5,108,Tahan
+3325,Batang,Jawa Tengah,Kabupaten,0,83.69,6,17,Sangat Tahan
+3326,Pekalongan,Jawa Tengah,Kabupaten,0,74.99,5,177,Tahan
+3327,Pemalang,Jawa Tengah,Kabupaten,0,71.1,5,284,Tahan
+3328,Tegal,Jawa Tengah,Kabupaten,0,71.11,5,283,Tahan
+3329,Brebes,Jawa Tengah,Kabupaten,0,75.14,5,172,Tahan
+3371,Kota Magelang,Jawa Tengah,Kota,0,71.84,5,260,Tahan
+3372,Kota Surakarta,Jawa Tengah,Kota,0,68.54,4,349,Agak Tahan
+3373,Kota Salatiga,Jawa Tengah,Kota,0,79.33,6,61,Sangat Tahan
+3374,Kota Semarang,Jawa Tengah,Kota,0,74.28,5,199,Tahan
+3375,Kota Pekalongan,Jawa Tengah,Kota,0,70.2,5,303,Tahan
+3376,Kota Tegal,Jawa Tengah,Kota,0,69.87,5,308,Tahan
+3401,Kulon Progo,DI Yogyakarta,Kabupaten,0,72.31,5,245,Tahan
+3402,Bantul,DI Yogyakarta,Kabupaten,0,76.82,5,123,Tahan
+3403,Gunungkidul,DI Yogyakarta,Kabupaten,0,71.47,5,269,Tahan
+3404,Sleman,DI Yogyakarta,Kabupaten,0,85.5,6,7,Sangat Tahan
+3471,Kota Yogyakarta,DI Yogyakarta,Kota,0,72.11,5,251,Tahan
+3501,Pacitan,Jawa Timur,Kabupaten,0,72.07,5,255,Tahan
+3502,Ponorogo,Jawa Timur,Kabupaten,0,71.22,5,280,Tahan
+3503,Trenggalek,Jawa Timur,Kabupaten,0,76.82,5,122,Tahan
+3504,Tulungagung,Jawa Timur,Kabupaten,0,74.82,5,180,Tahan
+3505,Blitar,Jawa Timur,Kabupaten,0,69.71,5,319,Tahan
+3506,Kediri,Jawa Timur,Kabupaten,0,71.14,5,281,Tahan
+3507,Malang,Jawa Timur,Kabupaten,0,69.76,5,313,Tahan
+3508,Lumajang,Jawa Timur,Kabupaten,0,73.25,5,222,Tahan
+3509,Jember,Jawa Timur,Kabupaten,0,68.52,4,350,Agak Tahan
+3510,Banyuwangi,Jawa Timur,Kabupaten,0,77.62,6,103,Sangat Tahan
+3511,Bondowoso,Jawa Timur,Kabupaten,0,70.71,5,293,Tahan
+3512,Situbondo,Jawa Timur,Kabupaten,0,71.67,5,263,Tahan
+3513,Probolinggo,Jawa Timur,Kabupaten,0,68.16,4,357,Agak Tahan
+3514,Pasuruan,Jawa Timur,Kabupaten,0,70.84,5,289,Tahan
+3515,Sidoarjo,Jawa Timur,Kabupaten,0,77.12,5,113,Tahan
+3516,Mojokerto,Jawa Timur,Kabupaten,0,82.14,6,32,Sangat Tahan
+3517,Jombang,Jawa Timur,Kabupaten,0,80.93,6,44,Sangat Tahan
+3518,Nganjuk,Jawa Timur,Kabupaten,0,73.66,5,211,Tahan
+3519,Madiun,Jawa Timur,Kabupaten,0,75.24,5,169,Tahan
+3520,Magetan,Jawa Timur,Kabupaten,0,78.3,6,87,Sangat Tahan
+3521,Ngawi,Jawa Timur,Kabupaten,0,76.57,5,128,Tahan
+3522,Bojonegoro,Jawa Timur,Kabupaten,0,72.24,5,249,Tahan
+3523,Tuban,Jawa Timur,Kabupaten,0,73.23,5,224,Tahan
+3524,Lamongan,Jawa Timur,Kabupaten,0,77.06,5,114,Tahan
+3525,Gresik,Jawa Timur,Kabupaten,0,78.46,6,85,Sangat Tahan
+3526,Bangkalan,Jawa Timur,Kabupaten,1,61.95,4,426,Agak Tahan
+3527,Sampang,Jawa Timur,Kabupaten,1,63.38,4,415,Agak Tahan
+3528,Pamekasan,Jawa Timur,Kabupaten,1,63.53,4,414,Agak Tahan
+3529,Sumenep,Jawa Timur,Kabupaten,0,73.5,5,215,Tahan
+3571,Kota Kediri,Jawa Timur,Kota,0,70.41,5,298,Tahan
+3572,Kota Blitar,Jawa Timur,Kota,0,69.56,5,322,Tahan
+3573,Kota Malang,Jawa Timur,Kota,0,66.73,4,375,Agak Tahan
+3574,Kota Probolinggo,Jawa Timur,Kota,0,68.57,4,346,Agak Tahan
+3575,Kota Pasuruan,Jawa Timur,Kota,0,71.46,5,270,Tahan
+3576,Kota Mojokerto,Jawa Timur,Kota,0,68.75,4,343,Agak Tahan
+3577,Kota Madiun,Jawa Timur,Kota,0,77.65,6,100,Sangat Tahan
+3578,Kota Surabaya,Jawa Timur,Kota,0,73.28,5,219,Tahan
+3579,Kota Batu,Jawa Timur,Kota,0,73.08,5,229,Tahan
+3601,Pandeglang,Banten,Kabupaten,0,65.24,4,394,Agak Tahan
+3602,Lebak,Banten,Kabupaten,0,75.16,5,171,Tahan
+3603,Tangerang,Banten,Kabupaten,0,79.39,6,58,Sangat Tahan
+3604,Serang,Banten,Kabupaten,0,82.12,6,33,Sangat Tahan
+3671,Kota Tangerang,Banten,Kota,0,81.43,6,41,Sangat Tahan
+3672,Kota Cilegon,Banten,Kota,0,76.15,5,143,Tahan
+3673,Kota Serang,Banten,Kota,0,78.52,6,83,Sangat Tahan
+3674,Kota Tangerang Selatan,Banten,Kota,0,78.24,6,88,Sangat Tahan
+5101,Jembrana,Bali,Kabupaten,0,78.04,6,94,Sangat Tahan
+5102,Tabanan,Bali,Kabupaten,0,77.79,6,98,Sangat Tahan
+5103,Badung,Bali,Kabupaten,0,88.79,6,1,Sangat Tahan
+5104,Gianyar,Bali,Kabupaten,0,83.31,6,21,Sangat Tahan
+5105,Klungkung,Bali,Kabupaten,0,73.79,5,210,Tahan
+5106,Bangli,Bali,Kabupaten,0,74.17,5,201,Tahan
+5107,Karangasem,Bali,Kabupaten,0,75.72,5,157,Tahan
+5108,Buleleng,Bali,Kabupaten,0,75.76,5,155,Tahan
+5171,Kota Denpasar,Bali,Kota,0,83.79,6,16,Sangat Tahan
+5201,Lombok Barat,Nusa Tenggara Barat,Kabupaten,0,73.5,5,216,Tahan
+5202,Lombok Tengah,Nusa Tenggara Barat,Kabupaten,0,75.07,5,175,Tahan
+5203,Lombok Timur,Nusa Tenggara Barat,Kabupaten,0,70.36,5,300,Tahan
+5204,Sumbawa,Nusa Tenggara Barat,Kabupaten,0,74.59,5,188,Tahan
+5205,Dompu,Nusa Tenggara Barat,Kabupaten,0,77.5,6,105,Sangat Tahan
+5206,Bima,Nusa Tenggara Barat,Kabupaten,0,77.98,6,96,Sangat Tahan
+5207,Sumbawa Barat,Nusa Tenggara Barat,Kabupaten,0,80.4,6,46,Sangat Tahan
+5208,Lombok Utara,Nusa Tenggara Barat,Kabupaten,0,76.97,5,116,Tahan
+5271,Kota Mataram,Nusa Tenggara Barat,Kota,0,78.16,6,90,Sangat Tahan
+5272,Kota Bima,Nusa Tenggara Barat,Kota,0,81.96,6,36,Sangat Tahan
+5301,Kupang,Nusa Tenggara Timur,Kabupaten,1,59.51,3,444,Agak Rentan
+5302,Timor Tengah Selatan,Nusa Tenggara Timur,Kabupaten,1,56.47,3,458,Agak Rentan
+5303,Timor Tengah Utara,Nusa Tenggara Timur,Kabupaten,1,58.57,3,448,Agak Rentan
+5304,Belu,Nusa Tenggara Timur,Kabupaten,1,56.52,3,457,Agak Rentan
+5305,Alor,Nusa Tenggara Timur,Kabupaten,1,55.7,3,465,Agak Rentan
+5306,Flores Timur,Nusa Tenggara Timur,Kabupaten,1,59.23,3,445,Agak Rentan
+5307,Sikka,Nusa Tenggara Timur,Kabupaten,1,61.8,4,430,Agak Tahan
+5308,Ende,Nusa Tenggara Timur,Kabupaten,1,63.06,4,420,Agak Tahan
+5309,Ngada,Nusa Tenggara Timur,Kabupaten,0,64.71,4,402,Agak Tahan
+5310,Manggarai,Nusa Tenggara Timur,Kabupaten,1,61.54,4,433,Agak Tahan
+5311,Sumba Timur,Nusa Tenggara Timur,Kabupaten,1,56.94,3,456,Agak Rentan
+5312,Sumba Barat,Nusa Tenggara Timur,Kabupaten,1,55.09,3,468,Agak Rentan
+5313,Lembata,Nusa Tenggara Timur,Kabupaten,1,54.25,3,474,Agak Rentan
+5314,Rote Ndao,Nusa Tenggara Timur,Kabupaten,1,55.34,3,466,Agak Rentan
+5315,Manggarai Barat,Nusa Tenggara Timur,Kabupaten,1,60.88,3,437,Agak Rentan
+5316,Nagekeo,Nusa Tenggara Timur,Kabupaten,1,57.74,3,453,Agak Rentan
+5317,Sumba Tengah,Nusa Tenggara Timur,Kabupaten,1,53.38,2,476,Rentan
+5318,Sumba Barat Daya,Nusa Tenggara Timur,Kabupaten,1,49.22,2,486,Rentan
+5319,Manggarai Timur,Nusa Tenggara Timur,Kabupaten,1,59.62,3,442,Agak Rentan
+5320,Sabu Raijua,Nusa Tenggara Timur,Kabupaten,1,51.43,2,480,Rentan
+5321,Malaka,Nusa Tenggara Timur,Kabupaten,1,59.56,3,443,Agak Rentan
+5371,Kota Kupang,Nusa Tenggara Timur,Kota,0,59.89,3,439,Agak Rentan
+6101,Sambas,Kalimantan Barat,Kabupaten,0,66.57,4,378,Agak Tahan
+6102,Mempawah,Kalimantan Barat,Kabupaten,0,74.31,5,197,Tahan
+6103,Sanggau,Kalimantan Barat,Kabupaten,0,75.8,5,154,Tahan
+6104,Ketapang,Kalimantan Barat,Kabupaten,0,73.19,5,225,Tahan
+6105,Sintang,Kalimantan Barat,Kabupaten,0,69.7,5,320,Tahan
+6106,Kapuas Hulu,Kalimantan Barat,Kabupaten,0,68.28,4,355,Agak Tahan
+6107,Bengkayang,Kalimantan Barat,Kabupaten,0,75.11,5,174,Tahan
+6108,Landak,Kalimantan Barat,Kabupaten,0,69.95,5,305,Tahan
+6109,Sekadau,Kalimantan Barat,Kabupaten,0,76.19,5,140,Tahan
+6110,Melawi,Kalimantan Barat,Kabupaten,0,68.79,4,342,Agak Tahan
+6111,Kayong Utara,Kalimantan Barat,Kabupaten,0,76.55,5,129,Tahan
+6112,Kubu Raya,Kalimantan Barat,Kabupaten,0,66.49,4,379,Agak Tahan
+6171,Kota Pontianak,Kalimantan Barat,Kota,0,73.16,5,227,Tahan
+6172,Kota Singkawang,Kalimantan Barat,Kota,0,77.47,6,106,Sangat Tahan
+6201,Kotawaringin Barat,Kalimantan Tengah,Kabupaten,0,72.58,5,242,Tahan
+6202,Kotawaringin Timur,Kalimantan Tengah,Kabupaten,0,81.35,6,42,Sangat Tahan
+6203,Kapuas,Kalimantan Tengah,Kabupaten,0,74.83,5,179,Tahan
+6204,Barito Selatan,Kalimantan Tengah,Kabupaten,0,69.03,4,333,Agak Tahan
+6205,Barito Utara,Kalimantan Tengah,Kabupaten,0,72.73,5,238,Tahan
+6206,Katingan,Kalimantan Tengah,Kabupaten,0,76.46,5,130,Tahan
+6207,Seruyan,Kalimantan Tengah,Kabupaten,0,64.72,4,401,Agak Tahan
+6208,Sukamara,Kalimantan Tengah,Kabupaten,0,69.19,4,328,Agak Tahan
+6209,Lamandau,Kalimantan Tengah,Kabupaten,0,72.29,5,246,Tahan
+6210,Gunung Mas,Kalimantan Tengah,Kabupaten,0,69.42,4,325,Agak Tahan
+6211,Pulang Pisau,Kalimantan Tengah,Kabupaten,0,72.71,5,239,Tahan
+6212,Murung Raya,Kalimantan Tengah,Kabupaten,0,61.09,3,435,Agak Rentan
+6213,Barito Timur,Kalimantan Tengah,Kabupaten,0,74.0,5,204,Tahan
+6271,Kota Palangkaraya,Kalimantan Tengah,Kota,0,76.05,5,149,Tahan
+6301,Tanah Laut,Kalimantan Selatan,Kabupaten,0,79.9,6,52,Sangat Tahan
+6302,Kotabaru,Kalimantan Selatan,Kabupaten,0,82.21,6,31,Sangat Tahan
+6303,Banjar,Kalimantan Selatan,Kabupaten,0,84.7,6,9,Sangat Tahan
+6304,Barito Kuala,Kalimantan Selatan,Kabupaten,0,84.42,6,11,Sangat Tahan
+6305,Tapin,Kalimantan Selatan,Kabupaten,0,82.6,6,25,Sangat Tahan
+6306,Hulu Sungai Selatan,Kalimantan Selatan,Kabupaten,0,84.56,6,10,Sangat Tahan
+6307,Hulu Sungai Tengah,Kalimantan Selatan,Kabupaten,0,85.67,6,6,Sangat Tahan
+6308,Hulu Sungai Utara,Kalimantan Selatan,Kabupaten,0,79.74,6,54,Sangat Tahan
+6309,Tabalong,Kalimantan Selatan,Kabupaten,0,85.23,6,8,Sangat Tahan
+6310,Tanah Bumbu,Kalimantan Selatan,Kabupaten,0,83.18,6,23,Sangat Tahan
+6311,Balangan,Kalimantan Selatan,Kabupaten,0,86.42,6,4,Sangat Tahan
+6371,Kota Banjarmasin,Kalimantan Selatan,Kota,0,76.78,5,124,Tahan
+6372,Kota Banjarbaru,Kalimantan Selatan,Kota,0,77.0,5,115,Tahan
+6401,Paser,Kalimantan Timur,Kabupaten,0,83.46,6,20,Sangat Tahan
+6402,Kutai Kartanegara,Kalimantan Timur,Kabupaten,0,86.5,6,3,Sangat Tahan
+6403,Berau,Kalimantan Timur,Kabupaten,0,82.0,6,35,Sangat Tahan
+6407,Kutai Barat,Kalimantan Timur,Kabupaten,0,78.0,6,95,Sangat Tahan
+6408,Kutai Timur,Kalimantan Timur,Kabupaten,0,80.17,6,49,Sangat Tahan
+6409,Penajam Paser Utara,Kalimantan Timur,Kabupaten,0,82.23,6,29,Sangat Tahan
+6411,Mahakam Ulu,Kalimantan Timur,Kabupaten,0,66.31,4,384,Agak Tahan
+6471,Kota Balikpapan,Kalimantan Timur,Kota,0,78.93,6,71,Sangat Tahan
+6472,Kota Samarinda,Kalimantan Timur,Kota,0,77.63,6,102,Sangat Tahan
+6474,Kota Bontang,Kalimantan Timur,Kota,0,77.94,6,97,Sangat Tahan
+6501,Bulungan,Kalimantan Utara,Kabupaten,0,70.82,5,290,Tahan
+6502,Malinau,Kalimantan Utara,Kabupaten,0,68.84,4,339,Agak Tahan
+6503,Nunukan,Kalimantan Utara,Kabupaten,0,76.03,5,150,Tahan
+6504,Tana Tidung,Kalimantan Utara,Kabupaten,0,64.83,4,398,Agak Tahan
+6571,Kota Tarakan,Kalimantan Utara,Kota,0,72.9,5,234,Tahan
+7101,Bolaang Mongondow,Sulawesi Utara,Kabupaten,0,79.08,6,67,Sangat Tahan
+7102,Minahasa,Sulawesi Utara,Kabupaten,0,73.81,5,207,Tahan
+7103,Kepulauan Sangihe,Sulawesi Utara,Kabupaten,0,64.08,4,407,Agak Tahan
+7104,Kepulauan Talaud,Sulawesi Utara,Kabupaten,0,65.94,4,388,Agak Tahan
+7105,Minahasa Selatan,Sulawesi Utara,Kabupaten,0,67.01,4,369,Agak Tahan
+7106,Minahasa Utara,Sulawesi Utara,Kabupaten,0,79.6,6,57,Sangat Tahan
+7107,Minahasa Tenggara,Sulawesi Utara,Kabupaten,0,71.43,5,273,Tahan
+7108,Bolaang Mongondow Utara,Sulawesi Utara,Kabupaten,0,74.98,5,178,Tahan
+7109,Kep. Siau Tagulandang Biaro,Sulawesi Utara,Kabupaten,0,58.34,3,451,Agak Rentan
+7110,Bolaang Mongondow Timur,Sulawesi Utara,Kabupaten,0,68.32,4,354,Agak Tahan
+7111,Bolaang Mongondow Selatan,Sulawesi Utara,Kabupaten,0,73.87,5,206,Tahan
+7171,Kota Manado,Sulawesi Utara,Kota,0,70.64,5,296,Tahan
+7172,Kota Bitung,Sulawesi Utara,Kota,0,73.62,5,212,Tahan
+7173,Kota Tomohon,Sulawesi Utara,Kota,0,80.08,6,50,Sangat Tahan
+7174,Kota Kotamobagu,Sulawesi Utara,Kota,0,75.43,5,162,Tahan
+7201,Banggai,Sulawesi Tengah,Kabupaten,0,76.35,5,134,Tahan
+7202,Poso,Sulawesi Tengah,Kabupaten,0,68.69,4,344,Agak Tahan
+7203,Donggala,Sulawesi Tengah,Kabupaten,0,61.94,4,427,Agak Tahan
+7204,Toli Toli,Sulawesi Tengah,Kabupaten,0,66.07,4,386,Agak Tahan
+7205,Buol,Sulawesi Tengah,Kabupaten,0,67.64,4,363,Agak Tahan
+7206,Morowali,Sulawesi Tengah,Kabupaten,0,77.54,6,104,Sangat Tahan
+7207,Banggai Kepulauan,Sulawesi Tengah,Kabupaten,0,69.73,5,316,Tahan
+7208,Parigi Moutong,Sulawesi Tengah,Kabupaten,0,70.96,5,286,Tahan
+7209,Tojo Una Una,Sulawesi Tengah,Kabupaten,0,69.24,4,327,Agak Tahan
+7210,Sigi,Sulawesi Tengah,Kabupaten,0,76.23,5,136,Tahan
+7211,Banggai Laut,Sulawesi Tengah,Kabupaten,0,64.31,4,404,Agak Tahan
+7212,Morowali Utara,Sulawesi Tengah,Kabupaten,0,71.75,5,262,Tahan
+7271,Kota Palu,Sulawesi Tengah,Kota,0,69.73,5,315,Tahan
+7301,Kepulauan Selayar,Sulawesi Selatan,Kabupaten,0,71.49,5,268,Tahan
+7302,Bulukumba,Sulawesi Selatan,Kabupaten,0,81.87,6,37,Sangat Tahan
+7303,Bantaeng,Sulawesi Selatan,Kabupaten,0,84.18,6,12,Sangat Tahan
+7304,Jeneponto,Sulawesi Selatan,Kabupaten,0,75.98,5,153,Tahan
+7305,Takalar,Sulawesi Selatan,Kabupaten,0,70.93,5,287,Tahan
+7306,Gowa,Sulawesi Selatan,Kabupaten,0,79.38,6,59,Sangat Tahan
+7307,Sinjai,Sulawesi Selatan,Kabupaten,0,76.13,5,144,Tahan
+7308,Bone,Sulawesi Selatan,Kabupaten,0,67.65,4,362,Agak Tahan
+7309,Maros,Sulawesi Selatan,Kabupaten,0,72.42,5,243,Tahan
+7310,Pangkajene Dan Kepulauan,Sulawesi Selatan,Kabupaten,0,78.94,6,70,Sangat Tahan
+7311,Barru,Sulawesi Selatan,Kabupaten,0,72.8,5,237,Tahan
+7312,Soppeng,Sulawesi Selatan,Kabupaten,0,78.14,6,91,Sangat Tahan
+7313,Wajo,Sulawesi Selatan,Kabupaten,0,74.33,5,196,Tahan
+7314,Sidenreng Rappang,Sulawesi Selatan,Kabupaten,0,75.68,5,158,Tahan
+7315,Pinrang,Sulawesi Selatan,Kabupaten,0,74.74,5,183,Tahan
+7316,Enrekang,Sulawesi Selatan,Kabupaten,0,68.55,4,348,Agak Tahan
+7317,Luwu,Sulawesi Selatan,Kabupaten,0,71.45,5,271,Tahan
+7318,Tana Toraja,Sulawesi Selatan,Kabupaten,1,61.69,4,431,Agak Tahan
+7322,Luwu Utara,Sulawesi Selatan,Kabupaten,0,77.63,6,101,Sangat Tahan
+7324,Luwu Timur,Sulawesi Selatan,Kabupaten,0,68.8,4,341,Agak Tahan
+7326,Toraja Utara,Sulawesi Selatan,Kabupaten,0,63.37,4,416,Agak Tahan
+7371,Kota Makassar,Sulawesi Selatan,Kota,0,76.42,5,132,Tahan
+7372,Kota Parepare,Sulawesi Selatan,Kota,0,75.33,5,166,Tahan
+7373,Kota Palopo,Sulawesi Selatan,Kota,0,76.85,5,121,Tahan
+7401,Kolaka,Sulawesi Tenggara,Kabupaten,0,70.8,5,291,Tahan
+7402,Konawe,Sulawesi Tenggara,Kabupaten,0,77.66,6,99,Sangat Tahan
+7403,Muna,Sulawesi Tenggara,Kabupaten,1,54.4,3,473,Agak Rentan
+7404,Buton,Sulawesi Tenggara,Kabupaten,0,65.71,4,392,Agak Tahan
+7405,Konawe Selatan,Sulawesi Tenggara,Kabupaten,0,69.08,4,332,Agak Tahan
+7406,Bombana,Sulawesi Tenggara,Kabupaten,0,71.67,5,264,Tahan
+7407,Wakatobi,Sulawesi Tenggara,Kabupaten,0,69.85,5,310,Tahan
+7408,Kolaka Utara,Sulawesi Tenggara,Kabupaten,0,66.98,4,370,Agak Tahan
+7409,Konawe Utara,Sulawesi Tenggara,Kabupaten,0,68.84,4,340,Agak Tahan
+7410,Buton Utara,Sulawesi Tenggara,Kabupaten,0,64.82,4,399,Agak Tahan
+7411,Kolaka Timur,Sulawesi Tenggara,Kabupaten,0,80.3,6,48,Sangat Tahan
+7412,Konawe Kepulauan,Sulawesi Tenggara,Kabupaten,1,46.38,2,491,Rentan
+7413,Muna Barat,Sulawesi Tenggara,Kabupaten,1,58.35,3,450,Agak Rentan
+7414,Buton Tengah,Sulawesi Tenggara,Kabupaten,1,56.01,3,464,Agak Rentan
+7415,Buton Selatan,Sulawesi Tenggara,Kabupaten,0,63.81,4,408,Agak Tahan
+7471,Kota Kendari,Sulawesi Tenggara,Kota,0,69.69,5,321,Tahan
+7472,Kota Bau Bau,Sulawesi Tenggara,Kota,0,64.21,4,406,Agak Tahan
+7501,Gorontalo,Gorontalo,Kabupaten,0,67.03,4,368,Agak Tahan
+7502,Boalemo,Gorontalo,Kabupaten,0,69.78,5,311,Tahan
+7503,Bone Bolango,Gorontalo,Kabupaten,0,72.17,5,250,Tahan
+7504,Pohuwato,Gorontalo,Kabupaten,0,74.75,5,182,Tahan
+7505,Gorontalo Utara,Gorontalo,Kabupaten,1,66.59,4,376,Agak Tahan
+7571,Kota Gorontalo,Gorontalo,Kota,0,71.39,5,274,Tahan
+7601,Pasangkayu,Sulawesi Barat,Kabupaten,0,60.63,3,438,Agak Rentan
+7602,Mamuju,Sulawesi Barat,Kabupaten,0,77.24,5,110,Tahan
+7603,Mamasa,Sulawesi Barat,Kabupaten,1,59.71,3,441,Agak Rentan
+7604,Polewali Mandar,Sulawesi Barat,Kabupaten,0,64.74,4,400,Agak Tahan
+7605,Majene,Sulawesi Barat,Kabupaten,0,68.96,4,335,Agak Tahan
+7606,Mamuju Tengah,Sulawesi Barat,Kabupaten,0,69.73,5,317,Tahan
+8101,Maluku Tengah,Maluku,Kabupaten,1,62.92,4,421,Agak Tahan
+8102,Maluku Tenggara,Maluku,Kabupaten,1,56.42,3,459,Agak Rentan
+8103,Kepulauan Tanimbar,Maluku,Kabupaten,1,42.4,1,499,Sangat Rentan
+8104,Buru,Maluku,Kabupaten,1,58.97,3,447,Agak Rentan
+8105,Seram Bagian Timur,Maluku,Kabupaten,1,56.94,3,455,Agak Rentan
+8106,Seram Bagian Barat,Maluku,Kabupaten,1,56.22,3,463,Agak Rentan
+8107,Kepulauan Aru,Maluku,Kabupaten,1,45.16,1,496,Sangat Rentan
+8108,Maluku Barat Daya,Maluku,Kabupaten,1,54.72,3,470,Agak Rentan
+8109,Buru Selatan,Maluku,Kabupaten,1,48.83,2,487,Rentan
+8171,Kota Ambon,Maluku,Kota,0,63.53,4,413,Agak Tahan
+8172,Kota Tual,Maluku,Kota,1,50.58,2,482,Rentan
+8201,Halmahera Barat,Maluku Utara,Kabupaten,1,53.1,2,477,Rentan
+8202,Halmahera Tengah,Maluku Utara,Kabupaten,1,57.64,3,454,Agak Rentan
+8203,Halmahera Utara,Maluku Utara,Kabupaten,0,61.81,4,429,Agak Tahan
+8204,Halmahera Selatan,Maluku Utara,Kabupaten,1,54.91,3,469,Agak Rentan
+8205,Kepulauan Sula,Maluku Utara,Kabupaten,1,50.09,2,483,Rentan
+8206,Halmahera Timur,Maluku Utara,Kabupaten,1,67.31,4,366,Agak Tahan
+8207,Pulau Morotai,Maluku Utara,Kabupaten,0,63.34,4,419,Agak Tahan
+8208,Pulau Taliabu,Maluku Utara,Kabupaten,1,49.69,2,484,Rentan
+8271,Kota Ternate,Maluku Utara,Kota,0,64.26,4,405,Agak Tahan
+8272,Kota Tidore Kepulauan,Maluku Utara,Kota,1,56.22,3,462,Agak Rentan
+9103,Jayapura,Papua,Kabupaten,0,64.83,4,397,Agak Tahan
+9105,Kepulauan Yapen,Papua,Kabupaten,1,52.41,2,479,Rentan
+9106,Biak Numfor,Papua,Kabupaten,1,49.6,2,485,Rentan
+9110,Sarmi,Papua,Kabupaten,1,58.49,3,449,Agak Rentan
+9111,Keerom,Papua,Kabupaten,1,56.32,3,461,Agak Rentan
+9115,Waropen,Papua,Kabupaten,1,45.34,1,495,Sangat Rentan
+9119,Supiori,Papua,Kabupaten,1,46.13,2,494,Rentan
+9120,Mamberamo Raya,Papua,Kabupaten,1,46.97,2,489,Rentan
+9171,Kota Jayapura,Papua,Kota,0,61.21,3,434,Agak Rentan
+9202,Manokwari,Papua Barat,Kabupaten,1,67.43,4,364,Agak Tahan
+9203,Fak Fak,Papua Barat,Kabupaten,1,52.87,2,478,Rentan
+9206,Teluk Bintuni,Papua Barat,Kabupaten,1,53.61,3,475,Agak Rentan
+9207,Teluk Wondama,Papua Barat,Kabupaten,1,51.06,2,481,Rentan
+9208,Kaimana,Papua Barat,Kabupaten,0,66.38,4,382,Agak Tahan
+9211,Manokwari Selatan,Papua Barat,Kabupaten,1,59.85,3,440,Agak Rentan
+9212,Pegunungan Arfak,Papua Barat,Kabupaten,1,33.09,1,505,Sangat Rentan
+9301,Merauke,Papua Selatan,Kabupaten,0,65.56,4,393,Agak Tahan
+9302,Boven Digoel,Papua Selatan,Kabupaten,1,46.51,2,490,Rentan
+9303,Mappi,Papua Selatan,Kabupaten,1,42.36,1,500,Sangat Rentan
+9304,Asmat,Papua Selatan,Kabupaten,1,46.17,2,493,Rentan
+9401,Nabire,Papua Tengah,Kabupaten,1,59.0,3,446,Agak Rentan
+9402,Puncak Jaya,Papua Tengah,Kabupaten,1,39.99,1,501,Sangat Rentan
+9403,Paniai,Papua Tengah,Kabupaten,1,27.27,1,511,Sangat Rentan
+9404,Mimika,Papua Tengah,Kabupaten,1,62.88,4,422,Agak Tahan
+9405,Puncak,Papua Tengah,Kabupaten,1,23.75,1,513,Sangat Rentan
+9406,Dogiyai,Papua Tengah,Kabupaten,1,36.33,1,503,Sangat Rentan
+9407,Intan Jaya,Papua Tengah,Kabupaten,1,27.34,1,510,Sangat Rentan
+9408,Deiyai,Papua Tengah,Kabupaten,1,28.96,1,508,Sangat Rentan
+9501,Jayawijaya,Papua Pegunungan,Kabupaten,1,42.51,1,498,Sangat Rentan
+9502,Pegunungan Bintang,Papua Pegunungan,Kabupaten,1,33.28,1,504,Sangat Rentan
+9503,Yahukimo,Papua Pegunungan,Kabupaten,1,27.41,1,509,Sangat Rentan
+9504,Tolikara,Papua Pegunungan,Kabupaten,1,31.11,1,507,Sangat Rentan
+9505,Mamberamo Tengah,Papua Pegunungan,Kabupaten,1,26.4,1,512,Sangat Rentan
+9506,Yalimo,Papua Pegunungan,Kabupaten,1,37.42,1,502,Sangat Rentan
+9507,Lanny Jaya,Papua Pegunungan,Kabupaten,1,31.51,1,506,Sangat Rentan
+9508,Nduga,Papua Pegunungan,Kabupaten,1,19.93,1,514,Sangat Rentan
+9601,Sorong,Papua Barat Daya,Kabupaten,1,55.22,3,467,Agak Rentan
+9602,Sorong Selatan,Papua Barat Daya,Kabupaten,1,46.19,2,492,Rentan
+9603,Raja Ampat,Papua Barat Daya,Kabupaten,1,57.75,3,452,Agak Rentan
+9604,Tambrauw,Papua Barat Daya,Kabupaten,1,44.22,1,497,Sangat Rentan
+9605,Maybrat,Papua Barat Daya,Kabupaten,1,48.58,2,488,Rentan
+9671,Kota Sorong,Papua Barat Daya,Kota,0,62.6,4,424,Agak Tahan
